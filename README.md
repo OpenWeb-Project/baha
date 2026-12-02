@@ -1,22 +1,93 @@
-# Baha — open-source product planning showcase
+<div align="center">
 
-Explore strategy, goals, initiatives, ideas, feature boards, releases, roadmaps,
-knowledge documents, and an agent proposal inbox. Baha starts immediately as
-**Demo User** with a realistic cycling-product workspace. No login, database,
-API key, or environment file is required.
+# Baha
 
-## Quick start
+**Product planning, from the first idea to the release.**
 
-Use a current Bun release.
+[Open Baha](https://gobaha.com/) · [Visual guide](docs/user-guide.md) · [Run it yourself](docs/getting-started.md) · [OpenWeb](https://openweb.co.nz/)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+[![OpenWeb project](https://img.shields.io/badge/OpenWeb-Community-4f46e5.svg)](https://openweb.co.nz/projects/baha)
+
+</div>
+
+Baha is an open-source product planning platform for deciding what to build, why it matters, and when it should ship. Bring strategy, customer ideas, prioritization, releases, roadmaps, and product knowledge into one workspace.
+
+![Baha features board with cards grouped into three product releases](docs/screenshots/features-board.jpg)
+
+*The actual application, running from this repository with its included sample workspace. Select any screenshot to inspect it at full size.*
+
+## Start here
+
+| I want to… | Go to… |
+| --- | --- |
+| Understand the platform visually | [Feature tour and guided workflow](docs/user-guide.md) |
+| Run my own copy | [Installation, commands, and troubleshooting](docs/getting-started.md) |
+| Publish an instance or build shared team hosting | [Hosting and backend guide](docs/hosting.md) |
+| Understand the code and customize it | [Architecture and extension guide](docs/architecture.md) |
+| Contribute an improvement | [Contribution guide](CONTRIBUTING.md) |
+
+## Who is it for?
+
+Product managers, founders, product operations teams, and contributors who want to understand or build a planning system they can own.
+
+The repository contains a working application, editable source, an MIT license, and an example workspace to learn from. **The default storage model is browser-local:** you can create and edit records immediately without signing in or provisioning a backend. A shared, authenticated team service requires the backend work described in the [hosting guide](docs/hosting.md).
+
+## What you can do
+
+| Area | What it helps you do | Where to start |
+| --- | --- | --- |
+| Strategy and goals | Describe the direction and outcomes that make the work worthwhile. | Strategy |
+| Ideas | Capture feedback, discuss opportunities, and promote ideas into planned work. | Ideas |
+| Features and priorities | Compare value, edit details, and organize features across releases. | Features → Board / Prioritization |
+| Releases and roadmaps | See delivery windows and communicate the plan visually. | Releases / Roadmaps |
+| Knowledge | Keep product context and documents next to planning decisions. | Knowledge |
+| Agent inbox | Review a proposed change with its before-and-after context; apply, dismiss, or undo it. | Agent inbox |
+
+## See the platform
+
+### Give the work a direction
+
+![Give the work a direction in Baha](docs/screenshots/strategy.jpg)
+
+Strategy and goals explain the outcomes behind your roadmap.
+
+### Communicate the plan
+
+![Communicate the plan in Baha](docs/screenshots/roadmap.jpg)
+
+Use the roadmap to see planned work across time.
+
+### Review suggestions before applying them
+
+![Review suggestions before applying them in Baha](docs/screenshots/agent-inbox.jpg)
+
+The inbox makes proposed changes inspectable. The included suggestions are generated locally, without a model service.
+
+[See the full walkthrough →](docs/user-guide.md)
+
+## Your first workflow
+
+```text
+Feedback → Idea → Prioritized feature → Release → Roadmap
+```
+
+Open the Fredwin Cycling Product workspace. Read a goal, compare a few feature cards, open a release, and review a proposal in the Agent inbox. Then change a record and reload to see browser persistence in action.
+
+The [step-by-step guide](docs/user-guide.md) explains where to click, what each area does, and how the pieces connect.
+
+## Run it locally
+
+Install Git, Node.js 22.12+ (Node 24 was used for repository validation), and Bun. Then:
 
 ```sh
-git clone https://github.com/OpenWeb-Project/baha.git baha
+git clone https://github.com/OpenWeb-Project/baha.git
 cd baha
-bun install
+bun install --frozen-lockfile
 bun run dev
 ```
 
-Open the local URL printed by Vite.
+Open the local URL printed in your terminal. No `.env`, account, database, or API key is required for this default build. Prefer npm? See the [alternative setup instructions](docs/getting-started.md#using-npm).
 
 ```sh
 bun run test
@@ -24,71 +95,32 @@ bun run build
 bun run preview
 ```
 
-## Demo behavior
+Build output and deployment differ between the three platforms; follow this repository's [hosting guide](docs/hosting.md).
 
-- Create, edit, delete, move, and review records directly in the browser.
-- All workspace edits, documents, saved views, and settings use a versioned
-  localStorage entry, `baha-demo-workspace-v1`.
-- Reloading preserves changes. Each browser/origin has an independent workspace.
-- The reset icon in the top banner restores bundled demo records after confirmation.
-  It only clears Baha's demo entry, not other browser storage or existing cloud data.
-- If localStorage is blocked or full, changes remain usable in memory for the session.
-- Agent suggestions are deterministic examples: apply, dismiss, and undo work locally.
-  Connection test proposals are generated locally, with no AI charges or network service.
-- Demo records and user identities are fictional/sample content, not production accounts.
+## Data and capabilities
 
-## Architecture
+- Edits are saved in localStorage for this browser and site address. A different browser, device, port, or domain has a separate workspace.
+- The included people and records are sample content. Selecting a person is a local workspace action, not authentication.
+- Reloading normally preserves edits. Clearing site data, using temporary browsing storage, or restoring sample data can remove them.
+- The application does not currently synchronize work between visitors or devices. Publishing the site does not change that storage model.
+- The Agent inbox uses deterministic local suggestions. Connection examples do not establish a live integration with the other platforms.
 
-React 19, TanStack Start/Router, Vite, and Tailwind CSS power the app. The migrated
-workspace retains its original JSX screens, design tokens, and history navigation.
+## Part of the OpenWeb ecosystem
 
-```text
-src/routes/              Public entry and deep-link splat
-src/components/BahaApp.tsx  Browser startup, demo identity, banner, and reset
-src/baha-app/             Feature board, panels, icons, and bundled demo records
-src/baha-app/workspace/   Strategy, ideas, roadmaps, documents, record editing
-src/baha-app/baha/        Navigation, agent inbox, local proposal intake
-src/baha-app/storage.js   Browser persistence boundary (readValue/writeValue)
-src/styles.css           Shared tokens and demo banner styling
-public/                  Local brand assets
-```
+| Platform | Role in the workflow | Explore |
+| --- | --- | --- |
+| **Slackish** | Discuss feedback, collect context, and share decisions | [App](https://slackish.app/) · [Source](https://github.com/OpenWeb-Project/slackish) |
+| **Baha** | Set direction, prioritize opportunities, and plan releases | [App](https://gobaha.com/) · [Source](https://github.com/OpenWeb-Project/baha) |
+| **Tessera** | Track delivery and maintain the supporting documentation | [App](https://tessera.openweb.co.nz/) · [Source](https://github.com/OpenWeb-Project/tessera) |
 
-`/` and `/$` render the workspace client-only. Keep the splat route: Baha owns
-its sub-path navigation. Storage is configured before the workspace module is
-loaded. The standalone package contains no hosted-account integration, database migration,
-or editor-specific telemetry. No cloud accounts or external data are accessed.
+A practical loop: discuss a problem in Slackish → capture and prioritize it in Baha → create delivery issues and documentation in Tessera → share the outcome in Slackish. These are independent applications; today the handoffs are manual. There is no shared account, automatic record sync, or live cross-platform integration in the default builds.
 
-## Deploy your own instance
+[Explore OpenWeb](https://openweb.co.nz/) · [Platform guide](https://openweb.co.nz/projects/baha) · [Community repositories](https://github.com/OpenWeb-Project)
 
-Fork the repository, install dependencies, and run the build command. The current
-TanStack Start configuration emits a Node.js server build with Nitro. Run `bun run build`,
-then start the generated server with `node .output/server/index.mjs`. To deploy on
-another runtime, change the Nitro preset in `vite.config.ts`. This is not a plain
-static-HTML SPA export. No cloud database provisioning
-or secrets are required for the default demo deployment.
+## Contribute and make it yours
 
-## Optional external backend
+Fork the project, adapt it to your workflow, and share improvements through a pull request. Good starting points include accessibility, clearer empty states, documentation, persistence reliability, and backend adapters. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and validation commands.
 
-Keep the local demo as the default. To add a database for your own deployment:
+[Report an issue](https://github.com/OpenWeb-Project/baha/issues) · [Download source ZIP](https://github.com/OpenWeb-Project/baha/archive/refs/heads/main.zip)
 
-1. Implement a storage adapter at `src/baha-app/storage.js`. Preload data before
-   rendering in `BahaApp`, and route `readValue`/`writeValue` through the adapter.
-   Keep `local:` and `ws:` keys so existing screens require no changes.
-2. Provision your own database and schema. A key/value workspace table is sufficient
-   for the current shape; design and apply the schema in your own environment.
-3. Add authenticated server functions for private reads/writes. Validate every
-   request server-side and enforce ownership in the database; UI guards alone are insufficient.
-4. Keep database credentials and private API keys server-side. Do not use a `VITE_`
-   prefix for secrets or put credentials in source control.
-5. Replace deterministic intake with your own authenticated integration only if needed.
-   There are no live AI calls in the default showcase.
-
-If you fork Baha, update the GitHub link in `src/components/BahaApp.tsx` to point to your fork.
-
-## Open source
-
-Released under the MIT License. See `LICENSE`.
-
-## Contributing
-
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and pull request guidance.
+Released under the [MIT License](LICENSE). You may use, modify, and redistribute the software, including commercially, subject to the license terms.

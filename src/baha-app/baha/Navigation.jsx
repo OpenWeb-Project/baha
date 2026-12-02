@@ -207,9 +207,9 @@ export function WorkspaceNav({ route, onTour }) {
         <p className="b-brand-tagline">Product planning.<br />On your terms.</p>
         <div className="b-sidebar-foot">
           <RouteLink to="personal/my-work" onFollow={navigate}>
-            <span className="b-avatar">{(globalThis.__bahaUserName || "Demo User").split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("")}</span>
+            <span className="b-avatar">{(globalThis.__bahaUserName || "Workspace Member").split(/[\s@.]+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("")}</span>
             <span>
-              {globalThis.__bahaUserName || "Demo User"}<small>Product workspace</small>
+              {globalThis.__bahaUserName || "Workspace Member"}<small>Product workspace</small>
             </span>
           </RouteLink>
           <button

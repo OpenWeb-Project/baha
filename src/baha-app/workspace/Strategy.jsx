@@ -393,7 +393,7 @@ export function StrategyOverview() {
           {show && (
             <div className="rec-fields">
               {[
-                ["Product line", "Fredwin Software (Demo)"],
+                ["Product line", "Fredwin Software"],
                 ["Owners", ""],
                 ["Watchers", "No watchers"],
                 ["Color", "🟥"],
@@ -591,7 +591,7 @@ export function Profile({ route }) {
       <div className="ws-split">
         <aside className="ws-side">
           <h4>⌄ Inherited {persona ? "personas" : "competitors"}</h4>
-          <p>Fredwin Software (Demo)</p>
+          <p>Fredwin Software</p>
           <div className="ws-bin">
             {[initial, ...list(kind).map((r) => r.name)].map((n) => (
               <button className="ws-chip" key={n} onClick={() => select(n)}>

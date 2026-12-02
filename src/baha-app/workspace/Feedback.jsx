@@ -199,7 +199,7 @@ function IdeasDashboard({ rows, open, setFilter, panels, create }) {
             "No watchers"
           ) : (
             <button className="ws-textlink" onClick={() => go("ideas/list")}>
-              Fredwin Cycling Demo Ideas Portal
+              Fredwin Cycling Ideas Portal
             </button>
           )}
         </p>

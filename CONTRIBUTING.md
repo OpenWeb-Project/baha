@@ -1,6 +1,6 @@
 # Contributing to Baha
 
-Thanks for helping improve Baha. This repository is a browser-persisted demo;
+Thanks for helping improve Baha. This repository is a browser-persisted workspace;
 keep the default experience usable without accounts, API keys, or a backend.
 
 ## Local development

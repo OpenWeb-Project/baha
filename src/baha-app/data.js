@@ -1,5 +1,5 @@
 export const workspace =
-  globalThis.__bahaWorkspaceName || "Fredwin Cycling Product (Demo)";
+  globalThis.__bahaWorkspaceName || "Fredwin Cycling Product";
 export const statuses = [
   "Under consideration",
   "In design",

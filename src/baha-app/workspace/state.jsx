@@ -345,7 +345,7 @@ export function WorkspaceProvider({
                     (max + 1),
                   name,
                   type,
-                  createdBy: globalThis.__bahaUserName || "Demo User",
+                  createdBy: globalThis.__bahaUserName || "Workspace Member",
                   status: type === "Idea" ? "Needs review" : "Not started",
                   date: new Date().toLocaleDateString("en-US", {
                     month: "short",

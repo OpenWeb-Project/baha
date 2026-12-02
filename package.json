@@ -57,7 +57,7 @@
     "vitest": "^4.1.12"
   },
   "version": "1.0.0",
-  "description": "A self-contained, browser-persisted product planning workspace.",
+  "description": "Open-source product planning with strategy, ideas, priorities, releases, roadmaps and knowledge.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -66,5 +66,5 @@
   "bugs": {
     "url": "https://github.com/OpenWeb-Project/baha/issues"
   },
-  "homepage": "https://github.com/OpenWeb-Project/baha#readme"
+  "homepage": "https://gobaha.com/"
 }

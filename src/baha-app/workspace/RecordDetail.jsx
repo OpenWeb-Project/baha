@@ -112,14 +112,14 @@ export function RecordDetail({ record: r, full, showProposals }) {
     [entry, setEntry] = useState(""),
     [internal, setInternal] = useState(false);
   const [moveRelease, setMoveRelease] = useState(false);
-  const createdBy = r.createdBy || fields["Created by"] || globalThis.__bahaUserName || "Demo User",
+  const createdBy = r.createdBy || fields["Created by"] || globalThis.__bahaUserName || "Workspace Member",
     created = r.created || (idea && r.date) || "Nov 27, 2026";
   const byline =
     source.byline ||
     "Created by " +
       createdBy +
       (idea && source.name && r.id !== "DEMO-I-1"
-        ? " in Fredwin Cycling Demo Ideas Portal"
+        ? " in Fredwin Cycling Ideas Portal"
         : "") +
       " on " +
       created;
@@ -426,7 +426,7 @@ export function RecordDetail({ record: r, full, showProposals }) {
         </button>
       );
     if (label === "Created by" || label === "Owner") {
-      const n = label === "Owner" ? fields.Owner || globalThis.__bahaUserName || "Demo User" : createdBy;
+      const n = label === "Owner" ? fields.Owner || globalThis.__bahaUserName || "Workspace Member" : createdBy;
       return (
         <>
           <i className="rec-avatar">{initials(n)}</i>
@@ -475,7 +475,7 @@ export function RecordDetail({ record: r, full, showProposals }) {
           value={r.assignee || "Default (Unassigned)"}
           onChange={(e) => change({ assignee: e.target.value })}
         >
-          {["Default (Unassigned)", globalThis.__bahaUserName || "Demo User"].map((v) => (
+          {["Default (Unassigned)", globalThis.__bahaUserName || "Workspace Member"].map((v) => (
             <option key={v}>{v}</option>
           ))}
         </select>
@@ -727,7 +727,7 @@ export function RecordDetail({ record: r, full, showProposals }) {
   else if (tab === "Portals")
     panel = (
       <section className="rec-section">
-        <h3>Ideas portals</h3>Fredwin Cycling Demo Ideas Portal
+        <h3>Ideas portals</h3>Fredwin Cycling Ideas Portal
       </section>
     );
   else if (tab === "Research" || tab === "History")

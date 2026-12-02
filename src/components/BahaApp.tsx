@@ -20,8 +20,8 @@ function Workspace() {
     try { storage = window.localStorage; } catch { /* Memory-only fallback. */ }
     configureStorage({ storage });
     const globals = globalThis as { __bahaWorkspaceName?: string; __bahaUserName?: string };
-    globals.__bahaWorkspaceName = "Fredwin Cycling Product (Demo)";
-    globals.__bahaUserName = "Demo User";
+    globals.__bahaWorkspaceName = "Fredwin Cycling Product";
+    globals.__bahaUserName = "Workspace Member";
     setReady(true);
   }, []);
 
@@ -34,10 +34,10 @@ function Workspace() {
   if (!ready) return null;
   return (
     <div className="demo-showcase">
-      <header className="demo-topbar" aria-label="Open source demo">
-        <span className="demo-label">Demo Mode · Open Source Project</span>
+      <header className="demo-topbar" aria-label="Open source workspace">
+        <span className="demo-label">Baha · Open Source</span>
         <div className="demo-actions">
-          <Button variant="ghost" size="icon" className="demo-reset" title="Reset to default demo data" aria-label="Reset to default demo data" onClick={() => setConfirmReset(true)}><RotateCcw /></Button>
+          <Button variant="ghost" size="icon" className="demo-reset" title="Restore sample data" aria-label="Restore sample data" onClick={() => setConfirmReset(true)}><RotateCcw /></Button>
           <Button asChild size="sm" className="demo-repo"><a href="https://github.com/OpenWeb-Project/baha" target="_blank" rel="noopener noreferrer"><Github />View on GitHub / Download Code</a></Button>
           <a className="demo-openweb" href="https://openweb.co.nz/" target="_blank" rel="noopener noreferrer">Back to OpenWeb</a>
         </div>
@@ -48,11 +48,11 @@ function Workspace() {
       {confirmReset && (
         <div className="demo-reset-overlay">
           <section className="demo-reset-dialog" role="dialog" aria-modal="true" aria-labelledby="reset-title">
-            <h2 id="reset-title">Reset demo workspace?</h2>
-            <p>This removes your changes in this browser and restores the default demo records.</p>
+            <h2 id="reset-title">Restore sample workspace?</h2>
+            <p>This removes your changes in this browser and restores the sample records.</p>
             <div className="demo-actions">
               <Button variant="outline" className="demo-cancel" autoFocus onClick={() => setConfirmReset(false)}>Cancel</Button>
-              <Button className="demo-repo" onClick={reset}>Reset demo data</Button>
+              <Button className="demo-repo" onClick={reset}>Restore sample data</Button>
             </div>
           </section>
         </div>
