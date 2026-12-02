@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://gobaha.com/">
+  <img src="public/assets/brand/baha-app-icon.svg" alt="Baha logo" width="104" height="104">
+</a>
+
 # Baha
 
 **Product planning, from the first idea to the release.**
