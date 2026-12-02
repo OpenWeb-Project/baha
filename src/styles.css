@@ -195,6 +195,14 @@
 .demo-topbar .demo-repo:hover, .demo-reset-dialog .demo-repo:hover {
   background: var(--baha-indigo-hover) !important;
 }
+.demo-openweb {
+  color: var(--baha-indigo);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.demo-openweb:hover { color: var(--baha-indigo-hover); }
 .demo-workspace .shell { height: calc(100dvh - var(--demo-bar-height)); }
 .demo-workspace .b-sidebar { top: var(--demo-bar-height); }
 .demo-reset-overlay {
@@ -221,5 +229,7 @@
   .demo-showcase { --demo-bar-height: 88px; }
   .demo-topbar { flex-wrap: wrap; align-content: center; justify-content: center; gap: 6px; padding: 6px 8px; }
   .demo-label { width: 100%; text-align: center; }
+  .demo-actions { flex-wrap: wrap; justify-content: center; gap: 6px 10px; }
   .demo-topbar .demo-repo { font-size: 11px; }
+  .demo-openweb { font-size: 11px; }
 }

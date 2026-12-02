@@ -39,6 +39,7 @@ function Workspace() {
         <div className="demo-actions">
           <Button variant="ghost" size="icon" className="demo-reset" title="Reset to default demo data" aria-label="Reset to default demo data" onClick={() => setConfirmReset(true)}><RotateCcw /></Button>
           <Button asChild size="sm" className="demo-repo"><a href="https://github.com/OpenWeb-Project/baha" target="_blank" rel="noopener noreferrer"><Github />View on GitHub / Download Code</a></Button>
+          <a className="demo-openweb" href="https://openweb.co.nz/" target="_blank" rel="noopener noreferrer">Back to OpenWeb</a>
         </div>
       </header>
       <div className="demo-workspace">
