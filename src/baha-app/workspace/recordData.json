@@ -1,0 +1,1815 @@
+{
+  "DEMO-I-21": {
+    "name": "Motivate me with voice prompts",
+    "description": "When I'm competing with other riders - especially when they are not near me - I want to know when I'm slower than they are or nearing the same speed. Compare me with them on the same leg of our route using the most recent rides' data (including the same day if they are ahead of me). Alert me to motivate me to pick up my pace.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Jonathon Kalick [EXAMPLE]",
+      "Product value": "55",
+      "Status": "Will not implement",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 10,
+    "rank": "7th",
+    "byline": "Created by Jonathon Kalick [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 27, 2026"
+  },
+  "DEMO-I-20": {
+    "name": "Compare riding patterns over time",
+    "description": "I ride the same route every day so I'd like to compare myself to..myself over time. A line graph would be great with distance and speed, for example.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "-5",
+      "Status": "Planned",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "17th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 25, 2026"
+  },
+  "DEMO-I-19": {
+    "name": "Encourage team exercise and weight loss",
+    "description": "A group of us ride to work and have a \"biggest loser\" contest. I'd like to be able to create a group and allow everyone to share their exercise details and weight loss progress.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Jonathon Kalick [EXAMPLE]",
+      "Product value": "-24",
+      "Status": "Planned",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 3,
+    "rank": "9th",
+    "byline": "Created by Jonathon Kalick [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 25, 2026"
+  },
+  "DEMO-I-18": {
+    "name": "Alert me to overtraining",
+    "description": "When I am at risk of overtraining, alert me based on all of my activity.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "47",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "11th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 24, 2026"
+  },
+  "DEMO-I-17": {
+    "name": "Consider my previous or current injuries",
+    "description": "I'm injured and want to automatically adjust my goals based on the injury but ensure that I am able to record that my goals changed because I was not well.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "66",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "12th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 22, 2026"
+  },
+  "DEMO-I-16": {
+    "name": "Suggest rides based on my history",
+    "description": "I like to travel to new places with my bike. But, I do not know the best routes when I get there. Based on my riding history, suggest routes that I might enjoy.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Ahmed Bilal [EXAMPLE]",
+      "Product value": "-59",
+      "Status": "Will not implement",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "Rahul Singh",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 17,
+    "entries": {
+      "Comments": [
+        "I suggest that we reconsider this for Q3 – cyclists are creatures of habit!"
+      ]
+    },
+    "rank": "4th",
+    "byline": "Created by Ahmed Bilal [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 22, 2026"
+  },
+  "DEMO-I-15": {
+    "name": "Train with friends using a shared training plan",
+    "description": "I want to train with my friends and have our stats captured as a group and then have the application suggest additional challenging routes for our next rides.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "29",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "13th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 18, 2026"
+  },
+  "DEMO-I-14": {
+    "name": "Show leaders for segments",
+    "description": "Show the fastest people over the same routes and segments.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Ahmed Bilal [EXAMPLE]",
+      "Product value": "-19",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 12,
+    "rank": "5th",
+    "byline": "Created by Ahmed Bilal [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 18, 2026"
+  },
+  "DEMO-I-13": {
+    "name": "Weather report alerts",
+    "description": "I hate riding in the rain and always forget to check the weather. Having an alert built in with a suggestion of an alternate indoor activity at the gym would be helpful.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "12",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "14th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 12, 2026"
+  },
+  "DEMO-I-12": {
+    "name": "Automatically update followers during a race via Twitter",
+    "description": "While racing, I'd like to send updates to my followers via Twitter but since I can't stop, I can't do this manually. I want to schedule the tweets at certain mile markers.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "-35",
+      "Status": "Planned",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "15th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 12, 2026"
+  },
+  "DEMO-I-11": {
+    "name": "Notifications when someone is faster",
+    "description": "Send an email notification when someone sets a faster time when I was the leader on the segment.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "-21",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "16th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 9, 2026"
+  },
+  "DEMO-I-10": {
+    "name": "Send data to my doctors",
+    "description": "I'd like to automatically send details of my workouts to my approved doctors so that they can file them in my medical record. At a minimum I should be able to download them and print them out.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "86",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 8, 2026"
+  },
+  "DEMO-I-9": {
+    "name": "Reward me for reaching my goals",
+    "description": "It may seem silly, but I like rewards such as avatars that unlock only when I reach milestones.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "-7",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 8, 2026"
+  },
+  "DEMO-I-8": {
+    "name": "Tell me what to eat based on a diet I'm following",
+    "description": "Rather than have me enter what I eat, let me pick a type of lifestyle or plan, e.g.: paleo, vegetarian, etc. and give me pre-populated choices based only on that plan. This will help me avoid foods that aren't allowed regardless of whether or not I'm within my calorie \"zone\".",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "17",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "18th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Nov 8, 2026"
+  },
+  "DEMO-I-7": {
+    "name": "Find friends running in the same area",
+    "description": "Based on my GPS, find others running in that area at the same time. Include the ability to chat.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Ahmed Bilal [EXAMPLE]",
+      "Product value": "59",
+      "Status": "Planned",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 11,
+    "rank": "6th",
+    "byline": "Created by Ahmed Bilal [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 5, 2026"
+  },
+  "DEMO-I-6": {
+    "name": "Suggest cross training based on performance",
+    "description": "Based on my goals, e.g.: running a marathon or cycling 100 miles AND based on how my progress is tracking, suggest cross training exercises that will help me reach my goal faster.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Karen Oglevee [EXAMPLE]",
+      "Product value": "0",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 13,
+    "rank": "",
+    "byline": "Created by Karen Oglevee [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 5, 2026"
+  },
+  "DEMO-I-5": {
+    "name": "Save \"Start\" and \"Finish\" so automatically starts/stops tracking",
+    "description": "When I run, I sometimes forget to turn on the tracker. More often I forget to turn it off and am only alerted it's still on when the timer announces my progress. By then it's too late - I've messed up my stats.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Karen Oglevee [EXAMPLE]",
+      "Product value": "-24",
+      "Status": "Already exists",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 21,
+    "rank": "1st",
+    "byline": "Created by Karen Oglevee [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 2, 2026"
+  },
+  "DEMO-I-4": {
+    "name": "Remind me when to fuel during my ride",
+    "description": "I ride long distances and want to maximize my performance and efficiency. Having a reminder of when to eat, based on how hard I've been riding would be fantastic.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Karen Oglevee [EXAMPLE]",
+      "Product value": "-83",
+      "Status": "Will not implement",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 20,
+    "rank": "3rd",
+    "byline": "Created by Karen Oglevee [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 2, 2026"
+  },
+  "DEMO-I-3": {
+    "name": "Sponsor competitions",
+    "description": "Allows sponsors to create their own weekly and monthly competitions that users can participate in and win awards.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Jonathon Kalick [EXAMPLE]",
+      "Product value": "-53",
+      "Status": "Already exists",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 21,
+    "rank": "2nd",
+    "byline": "Created by Jonathon Kalick [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Nov 2, 2026"
+  },
+  "DEMO-I-2": {
+    "name": "Track my friends in real-time",
+    "description": "I want to know where my friends are riding and how close they are to me at any given time. This is particularly useful for days when I am a bit late and want to catch up to the group.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Categories": "",
+      "Created by": "Rahul Singh",
+      "Product value": "-50",
+      "Status": "Planned",
+      "Tags": "Add tags",
+      "Themes": "Select themes",
+      "Watchers": "No watchers",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 0,
+    "rank": "10th",
+    "byline": "Created by Rahul Singh in Fredwin Cycling Demo Ideas Portal on Oct 30, 2026"
+  },
+  "DEMO-R-3": {
+    "name": "iOS v4.23 Release",
+    "description": "Enhanced notifications and a collection of customer requested enhancements.",
+    "fields": {
+      "Date range": "11/18/2026 — End on",
+      "Days to release": "24",
+      "Development started on": "Not started",
+      "For workspace": "Fredwin Cycling Product (Demo)",
+      "Goals": "#1 in social fitness cycling software Most used mobile apps",
+      "Initiatives": "Mobile Fredwin Cycling Tracker App upgrades",
+      "Owner": "Rahul Singh",
+      "Progress": "25% completed",
+      "Release date (external)": "Dec 21, 2026",
+      "Release date (internal)": "12/21/2026",
+      "Status": "Under consideration",
+      "Watchers": "No watchers"
+    },
+    "phases": [
+      [
+        "Review product strategy",
+        "11/18/2026 — 11/18/2026"
+      ],
+      [
+        "Prioritize customer ideas",
+        "11/19/2026 — 11/19/2026"
+      ],
+      [
+        "Add engineering requests",
+        "11/20/2026 — 11/20/2026"
+      ],
+      [
+        "Define included features",
+        "11/21/2026 — 11/23/2026"
+      ],
+      [
+        "Review release with product team",
+        "11/24/2026"
+      ],
+      [
+        "Development",
+        "11/25/2026 — 11/29/2026"
+      ],
+      [
+        "Launch planning",
+        "11/30/2026 — 12/01/2026"
+      ],
+      [
+        "Sales and Support training",
+        "12/02/2026"
+      ]
+    ],
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-1 #1 in social fitness cycling software",
+        "On track"
+      ],
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "DEMO-10",
+        "Push based weather alerts",
+        "Shipped"
+      ],
+      [
+        "DEMO-14",
+        "Remind users when to fuel during their rides",
+        "Shipped"
+      ],
+      [
+        "DEMO-12",
+        "Track my friends in real-time",
+        "Ready to develop"
+      ],
+      [
+        "DEMO-11",
+        "Navigation for safest routes",
+        "Ready to develop"
+      ],
+      [
+        "DEMO-16",
+        "Track required maintenance",
+        "In design"
+      ],
+      [
+        "DEMO-17",
+        "Allow a user to give another Kudos",
+        "In design"
+      ],
+      [
+        "DEMO-15",
+        "Notify my network when I win a KOM",
+        "Under consideration"
+      ],
+      [
+        "DEMO-13",
+        "Save \"Start\" and \"Finish\" and automatically start/stop tracking",
+        "Under consideration"
+      ]
+    ]
+  },
+  "DEMO-R-4": {
+    "name": "Giro d'Italia Web Release",
+    "description": "This is our first year building out a site for the race and we have been provided an exclusive licensing deal to broadcast the live feed online. The focus of the site will be on the broadcast.",
+    "fields": {
+      "Date range": "12/08/2026 — End on",
+      "Days to release": "94",
+      "Development started on": "Not started",
+      "For workspace": "Fredwin Cycling Product (Demo)",
+      "Goals": "Triple revenue YoY",
+      "Initiatives": "Localize into global markets",
+      "Owner": "Rahul Singh",
+      "Progress": "0% completed",
+      "Release date (external)": "Mar 1, 2027",
+      "Release date (internal)": "03/01/2027",
+      "Status": "Under consideration",
+      "Watchers": "No watchers"
+    },
+    "phases": [
+      [
+        "Review product strategy",
+        "12/08/2026 — 12/08/2026"
+      ],
+      [
+        "Prioritize customer ideas",
+        "12/09/2026 — 12/09/2026"
+      ],
+      [
+        "Add engineering requests",
+        "12/10/2026 — 12/10/2026"
+      ],
+      [
+        "Define included features",
+        "12/11/2026 — 12/13/2026"
+      ],
+      [
+        "Review release with product team",
+        "12/14/2026"
+      ],
+      [
+        "Development",
+        "12/15/2026 — 12/19/2026"
+      ],
+      [
+        "Launch planning",
+        "12/20/2026 — 12/21/2026"
+      ],
+      [
+        "Sales and Support training",
+        "12/22/2026"
+      ]
+    ],
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-2 Triple revenue YoY",
+        "Some progress"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "DEMO-9",
+        "Top level navigation",
+        "In design"
+      ],
+      [
+        "DEMO-6",
+        "Live video feed",
+        "Under consideration"
+      ],
+      [
+        "DEMO-7",
+        "Language options",
+        "In development"
+      ],
+      [
+        "DEMO-5",
+        "Store live interviews",
+        "Under consideration"
+      ],
+      [
+        "DEMO-8",
+        "Highlight tour stages",
+        "Under consideration"
+      ],
+      [
+        "DEMO-4",
+        "Live dashboard",
+        "Under consideration"
+      ]
+    ]
+  },
+  "DEMO-R-5": {
+    "name": "Android v3.24 Release",
+    "description": "Holiday marketplace additions. Ability for customers to buy through our pro team affiliates.",
+    "fields": {
+      "Date range": "12/08/2026 — End on",
+      "Days to release": "164",
+      "Development started on": "Not started",
+      "For workspace": "Fredwin Cycling Product (Demo)",
+      "Goals": "#1 in social fitness cycling software Most used mobile apps",
+      "Initiatives": "Mobile Fredwin Cycling Tracker App upgrades Partner self-serve sponsorship portal and API",
+      "Owner": "Rahul Singh",
+      "Progress": "0% completed",
+      "Release date (external)": "May 10, 2027",
+      "Release date (internal)": "05/10/2027",
+      "Status": "Under consideration",
+      "Watchers": "No watchers"
+    },
+    "phases": [
+      [
+        "Review product strategy",
+        "12/08/2026 — 12/08/2026"
+      ],
+      [
+        "Prioritize customer ideas",
+        "12/09/2026 — 12/09/2026"
+      ],
+      [
+        "Add engineering requests",
+        "12/10/2026 — 12/10/2026"
+      ],
+      [
+        "Define included features",
+        "12/11/2026 — 12/13/2026"
+      ],
+      [
+        "Review release with product team",
+        "12/14/2026"
+      ],
+      [
+        "Development",
+        "12/15/2026 — 12/19/2026"
+      ],
+      [
+        "Launch planning",
+        "12/20/2026 — 12/21/2026"
+      ],
+      [
+        "Sales and Support training",
+        "12/22/2026"
+      ]
+    ],
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-1 #1 in social fitness cycling software",
+        "On track"
+      ],
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-4 Partner self-serve sponsorship portal and API",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "DEMO-2",
+        "New marketplace section",
+        "Under consideration"
+      ],
+      [
+        "DEMO-3",
+        "Sponsored accomplishments",
+        "Under consideration"
+      ]
+    ]
+  },
+  "DEMO-23": {
+    "name": "Real-time leaderboard",
+    "description": "Present the live (on course) leaderboard on the site.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "12/06/2026 — 01/04/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "32",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-2": {
+    "name": "New marketplace section",
+    "description": "The new tab in the Android app will be for our premier partners to highlight their pro teams and allow fans to buy merchandise.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/28/2027 — 05/10/2027",
+      "Goals": "Top rated social fitness cycling apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "31",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-5 Android v3.24 Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-3 Top rated social fitness cycling apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-24": {
+    "name": "Sponsor marketplace",
+    "description": "Add a new sections this year where our sponsors have a 400x800 \"box\" to promote themselves.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "12/28/2026 — 01/04/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "30",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-20": {
+    "name": "Daily sponsor sweepstakes",
+    "description": "Highlight the sweepstakes on the home page in a banner at the top of the screen. This is reserved for our premier sponsors.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/11/2027 — 01/18/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "29",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "In development",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-16": {
+    "name": "Track required maintenance",
+    "description": "We already allow a user to enter their bike and other equipment they use. However, based on that information we should take it to the next step and allow the user to set mileage thresholds which will auto generate alerts to remind them to get their bike serviced.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "02/05/2027 — 04/02/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "23",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "In design",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-3": {
+    "name": "Sponsored accomplishments",
+    "description": "As part of the new sponsor friendly features we also want to enable key partners to run promotional events. For example, Sprint Winner is interested in offering cyclists who ride 500km in December 20% off their winter cycling apparel.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/23/2027 — 04/30/2027",
+      "Goals": "Top rated social fitness cycling apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "23",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-5 Android v3.24 Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-3 Top rated social fitness cycling apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-7": {
+    "name": "Language options",
+    "description": "Allow the user to select English, Italian, or French for the language used throughout the site.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/09/2027 — 03/27/2027",
+      "Goals": "International expansion",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "22",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "In development",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-4 International expansion",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-12": {
+    "name": "Track my friends in real-time",
+    "description": "I want to know where my friends are riding and how close they are to me at any given time. This is particularly useful for days when I am a bit late and want to catch up to the group.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/29/2027 — 02/05/2027",
+      "Goals": "Most used mobile apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "21",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Ready to develop",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-21": {
+    "name": "Integrate Twitter stream",
+    "description": "Further the real-time nature of the site by delivering tweets with the hashtag #tourdeCA on the home page.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/24/2027 — 02/06/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "20",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "In development",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-28": {
+    "name": "TV coverage",
+    "description": "Every stage of the event will be televised this year on The National Cycling Network. While many service providers now carry this channel -- a few still do not. On the home page add a TV listing icon that leads to a page that includes the stages and when they will be broadcast. Also include the station number by service provider.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/19/2027 — 02/22/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "20",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Ready to develop",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-6": {
+    "name": "Live video feed",
+    "description": "Highlight the video player in the front of the home page.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "02/05/2027 — 02/26/2027",
+      "Goals": "International expansion",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "20",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-4 International expansion",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-25": {
+    "name": "Tour de California history",
+    "description": "Add a top level nav and section to share the history of the tour and it's importance as the largest stage race in the US.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/11/2027 — 01/18/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "19",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Ready to develop",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-10": {
+    "name": "Push based weather alerts",
+    "description": "In many parts of the world storms pose a real risk to cyclists. The mobile app should be able to alert a rider to an approaching storm via an alert.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "12/19/2026 — 12/26/2026",
+      "Goals": "Most used mobile apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "19",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-5": {
+    "name": "Store live interviews",
+    "description": "As part of the live video feed -- also present the user with the ability to review past race coverage.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "03/01/2027 — 04/03/2027",
+      "Goals": "International expansion",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "19",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-4 International expansion",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-17": {
+    "name": "Allow a user to give another Kudos",
+    "description": "Cyclists often ride in groups and like to congratulate one another on a job well done. We should give cyclists the ability to give kudos to others in their network.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/18/2027 — 03/11/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "18",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "In design",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-27": {
+    "name": "Drilldown maps with stage details",
+    "description": "It is a multi-day stage race. We should highlight the entire race on one map of the state and allow the user to drill down to view info for each stage.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "03/01/2027 — 03/08/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "15",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "In design",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-11": {
+    "name": "Navigation for safest routes",
+    "description": "Cyclists ride when they can which means they ride at all hours of the day and sometimes night. It's hard to predict the traffic situation. A navigation system where a user could punch in their desired distance, start and end points and it would provide a few routes based on the safest conditions would be fantastic.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "03/13/2027 — 03/20/2027",
+      "Goals": "Most used mobile apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "14",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Ready to develop",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-14": {
+    "name": "Remind users when to fuel during their rides",
+    "description": "On long rides -- hydration and nutrition is critical. We should allow the user to set up alerts so they are notified at regular intervals as to when to drink and eat.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "12/19/2026 — 12/26/2026",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "14",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-9": {
+    "name": "Top level navigation",
+    "description": "The top level nav on the home page should be:\n\n-> Route\n\n-> Stages\n\n-> Cyclists\n\n-> Live coverage\n\n-> Sponsors",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/19/2027 — 01/26/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "14",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "In design",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-22": {
+    "name": "Spectator guide download",
+    "description": "Each stage has it's own Spectator Guide which highlights the course and the local sponsors. Add a link under the Fans sections that allows the guide to be downloaded.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/19/2027 — 02/13/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "13",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-26": {
+    "name": "Add section to showcase the Lifestyle Festival that precedes every stage",
+    "description": "This year's event includes a Lifestyle Festival at every race and is available to the public. We need to add a section to the site that promotes the on site activities and festivities at every venue.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "02/25/2027 — 03/25/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "11",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-8": {
+    "name": "Highlight tour stages",
+    "description": "Present a table of the stages and allow the user to drill down into them.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "03/25/2027 — 05/09/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "9",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-19": {
+    "name": "Fan photos of the day",
+    "description": "Add to the community section by allowing fans to upload their mobile photos from the race. Each day we will highlight the top 10 photos and give away one FSTWAY road bike to the person who took the most compelling picture that day.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/12/2027 — 02/08/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "8",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-29": {
+    "name": "Athlete profiles",
+    "description": "Add a section that highlights all of the athletes who will be competing. Include their name, basic bio info, team they ride for, and nationality.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/05/2027 — 05/02/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "8",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Ready to develop",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-15": {
+    "name": "Notify my network when I win a KOM",
+    "description": "We provide lists of the fastest times by riders for predefined routes today. Cyclists often compete for the best times and we should spur them on by notifying their network when they achieve a King of the Mountain (KOM).",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/15/2027 — 02/28/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "6",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-13": {
+    "name": "Save \"Start\" and \"Finish\" and automatically start/stop tracking",
+    "description": "It is very easy to forget to start the mobile app at the beginning of a ride. It would be terrific if the user could set a start and end point and the app (assuming it was running) knew to start and stop based on location.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "03/12/2027 — 04/29/2027",
+      "Goals": "Most used mobile apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "5",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-3 iOS v4.23 Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-4": {
+    "name": "Live dashboard",
+    "description": "Present a live dashboard during racing of the stage and overall results based on in course racing details.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/29/2027 — 03/04/2027",
+      "Goals": "International expansion",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "5",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-4 Giro d'Italia Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-4 International expansion",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-18": {
+    "name": "Add search",
+    "description": "Users complained last year that they could not search the site to quickly find the information they were looking for. This year we need to add search to the homepage.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/23/2027 — 05/21/2027",
+      "Goals": "Select goals",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "4",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-2 Tour de CA Web Release",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "Belongs to release phase",
+        "Define included features",
+        ""
+      ]
+    ]
+  },
+  "DEMO-30": {
+    "name": "Share places of interest in Italy",
+    "description": "Italy is a major cycling destination from folks from around the world. As part of the Giro coverage also highlight routes and places of interest for casual travelers.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "01/23/2027 — 02/20/2027",
+      "Goals": "International expansion",
+      "Initiative": "DEMO-S-2 Localize into global markets",
+      "Product value": "0",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-1 What's next",
+      "Status": "Will not implement",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-4 International expansion",
+        "Not started"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-2 Localize into global markets",
+        "Some progress"
+      ]
+    ]
+  },
+  "DEMO-31": {
+    "name": "Replace getting started guide",
+    "description": "Enhance the mobile getting started guide with a picture diagram that explains how best to get started.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/11/2027 — 04/18/2027",
+      "Goals": "Most used mobile apps",
+      "Initiative": "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+      "Product value": "0",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-1 What's next",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMOCO-G-3 Most used mobile apps",
+        "At risk"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-3 Mobile Fredwin Cycling Tracker App upgrades",
+        "On track"
+      ]
+    ]
+  },
+  "DEMO-32": {
+    "name": "Syndicate cycling route data",
+    "description": "Many cities want to make their roads safer and more convenient for cyclists, but they have a problem. They have very little data on where people ride and what influences their choices. We have tons of data that we can make anonymous and sell to these cities.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "04/09/2027 — 05/28/2027",
+      "Goals": "Triple revenue YoY",
+      "Initiative": "DEMO-S-4 Partner self-serve sponsorship portal and API",
+      "Product value": "0",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-1 What's next",
+      "Status": "Under consideration",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-2 Triple revenue YoY",
+        "Some progress"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-4 Partner self-serve sponsorship portal and API",
+        "Not started"
+      ]
+    ]
+  },
+  "DEMO-33": {
+    "name": "Highlight supporting Local Bike Shops (LBS)",
+    "description": "Many local bike shops host their own viewing parties and offer their own Tour de California promotions. We should offer them a way to list their promotions as a secondary page in the sponsors area.",
+    "fields": {
+      "Assigned to": "Default (Unassigned)",
+      "Date range": "12/01/2026 — 12/27/2026",
+      "Goals": "Largest partner ecosystem",
+      "Initiative": "DEMO-S-1 Enhance Tour de California coverage",
+      "Product value": "0",
+      "Progress": "Add progress",
+      "Release": "DEMO-R-1 What's next",
+      "Status": "Shipped",
+      "Tags": "Add tags",
+      "Type": "New",
+      "Watchers": "No watchers"
+    },
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-4 Largest partner ecosystem",
+        "On track"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ]
+    ]
+  },
+  "DEMO-I-1": {
+    "name": "Example Idea 1",
+    "description": "This is a description for an example idea",
+    "fields": {
+      "Assigned to": "",
+      "Categories": "",
+      "Created by": "Karen Oglevee [EXAMPLE]",
+      "Product value": "0",
+      "Status": "Future consideration",
+      "Tags": "Add tags",
+      "Themes": "",
+      "Watchers": "",
+      "Workspace": "Fredwin Cycling Product (Demo)"
+    },
+    "votes": 4,
+    "rank": "8th",
+    "byline": "Created by Karen Oglevee [EXAMPLE] in Fredwin Cycling Demo Ideas Portal on Oct 30, 2026"
+  },
+  "DEMO-R-1": {
+    "name": "What's next",
+    "description": "Backlog on features that are being considered.",
+    "fields": {
+      "Date range": "",
+      "Development started on": "Not started",
+      "For workspace": "Fredwin Cycling Product (Demo)",
+      "Goals": "",
+      "Initiatives": "",
+      "Owner": "",
+      "Progress": "0% completed",
+      "Status": "Under consideration",
+      "Watchers": ""
+    },
+    "relations": [
+      [
+        "DEMO-33",
+        "Highlight supporting Local Bike Shops (LBS)",
+        "Shipped"
+      ],
+      [
+        "DEMO-31",
+        "Replace getting started guide",
+        "Under consideration"
+      ],
+      [
+        "DEMO-32",
+        "Syndicate cycling route data",
+        "Under consideration"
+      ],
+      [
+        "DEMO-30",
+        "Share places of interest in Italy",
+        "Will not implement"
+      ]
+    ]
+  },
+  "DEMO-R-2": {
+    "name": "Tour de CA Web Release",
+    "description": "Enhanced real-time tracking for fans and sponsor marketplace.",
+    "fields": {
+      "Date range": "09/24/2026 — End on",
+      "Development started on": "Not started",
+      "For workspace": "Fredwin Cycling Product (Demo)",
+      "Goals": "#1 in social fitness cycling software Double revenue YoY",
+      "Initiatives": "Enhance Tour de California coverage",
+      "Owner": "Rahul Singh",
+      "Progress": "100% completed",
+      "Release date (external)": "Oct 27, 2026",
+      "Release date (internal)": "10/27/2026",
+      "Status": "Shipped",
+      "Watchers": "No watchers"
+    },
+    "phases": [
+      [
+        "Review product strategy",
+        "09/24/2026 — 09/24/2026"
+      ],
+      [
+        "Prioritize customer ideas",
+        "09/25/2026 — 09/25/2026"
+      ],
+      [
+        "Add engineering requests",
+        "09/26/2026 — 09/26/2026"
+      ],
+      [
+        "Define included features",
+        "09/27/2026 — 09/29/2026"
+      ],
+      [
+        "Review release with product team",
+        "09/30/2026"
+      ],
+      [
+        "Development",
+        "10/01/2026 — 10/05/2026"
+      ],
+      [
+        "Launch planning",
+        "10/06/2026 — 10/07/2026"
+      ],
+      [
+        "Sales and Support training",
+        "10/08/2026"
+      ]
+    ],
+    "relations": [
+      [
+        "Belongs to goal",
+        "DEMO-G-1 #1 in social fitness cycling software",
+        "On track"
+      ],
+      [
+        "Belongs to goal",
+        "DEMOCO-G-2 Double revenue YoY",
+        "Some progress"
+      ],
+      [
+        "Belongs to initiative",
+        "DEMO-S-1 Enhance Tour de California coverage",
+        "On track"
+      ],
+      [
+        "DEMO-23",
+        "Real-time leaderboard",
+        "Shipped"
+      ],
+      [
+        "DEMO-24",
+        "Sponsor marketplace",
+        "Shipped"
+      ],
+      [
+        "DEMO-20",
+        "Daily sponsor sweepstakes",
+        "In development"
+      ],
+      [
+        "DEMO-28",
+        "TV coverage",
+        "Ready to develop"
+      ],
+      [
+        "DEMO-21",
+        "Integrate Twitter stream",
+        "In development"
+      ],
+      [
+        "DEMO-25",
+        "Tour de California history",
+        "Ready to develop"
+      ],
+      [
+        "DEMO-27",
+        "Drilldown maps with stage details",
+        "In design"
+      ],
+      [
+        "DEMO-22",
+        "Spectator guide download",
+        "Under consideration"
+      ],
+      [
+        "DEMO-26",
+        "Add section to showcase the Lifestyle Festival that precedes every stage",
+        "Under consideration"
+      ],
+      [
+        "DEMO-19",
+        "Fan photos of the day",
+        "Under consideration"
+      ],
+      [
+        "DEMO-29",
+        "Athlete profiles",
+        "Ready to develop"
+      ],
+      [
+        "DEMO-18",
+        "Add search",
+        "Under consideration"
+      ]
+    ]
+  }
+}

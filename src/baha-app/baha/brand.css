@@ -1,0 +1,19 @@
+/* Open form: approved Baha brand masters live in brand/baha-open-form. */
+:root {
+  --baha-indigo: #5655bf;
+  --baha-ink: #242533;
+  --baha-off-white: #f8f9fc;
+  --baha-lavender: #edecf8;
+  --baha-white: #ffffff;
+  --baha-font: "Inter Variable", Inter, system-ui, sans-serif;
+  --baha-weight-body: 400;
+  --baha-weight-label: 500;
+  --baha-weight-heading: 600;
+
+  /* Supporting UI tones, derived from the brand palette. */
+  --baha-muted: #656575;
+  --baha-border: #e2e2eb;
+  --baha-border-strong: #c9c8df;
+  --baha-indigo-hover: #4746a4;
+  --baha-hover: #f2f1fa;
+}

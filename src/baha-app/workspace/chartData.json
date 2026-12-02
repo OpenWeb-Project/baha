@@ -1,0 +1,344 @@
+{
+  "points": {
+    "Idea": {
+      "Track my friends in real-time": [
+        3.0,
+        53.0
+      ],
+      "Tell me what to eat based on a diet I'm following": [
+        41.0,
+        24.0
+      ],
+      "Reward me for reaching my goals": [
+        22.0,
+        29.0
+      ],
+      "Send data to my doctors": [
+        92.0,
+        6.0
+      ],
+      "Notifications when someone is faster": [
+        52.0,
+        73.0
+      ],
+      "Automatically update followers during a race via Twitter": [
+        6.0,
+        41.0
+      ],
+      "Weather report alerts": [
+        76.0,
+        64.0
+      ],
+      "Train with friends using a shared training plan": [
+        61.0,
+        32.0
+      ],
+      "Consider my previous or current injuries": [
+        83.0,
+        17.0
+      ],
+      "Alert me to overtraining": [
+        77.0,
+        30.0
+      ],
+      "Compare riding patterns over time": [
+        8.0,
+        13.0
+      ],
+      "Sponsor competitions": [
+        25.0,
+        78.0
+      ],
+      "Remind me when to fuel during my ride": [
+        6.0,
+        89.0
+      ],
+      "Save \"Start\" and \"Finish\" so automatically starts/stops tracking": [
+        32.0,
+        56.0
+      ],
+      "Suggest cross training based on performance": [
+        3.0,
+        3.0
+      ],
+      "Find friends running in the same area": [
+        64.0,
+        5.0
+      ],
+      "Show leaders for segments": [
+        4.0,
+        23.0
+      ],
+      "Suggest rides based on my history": [
+        7.0,
+        66.0
+      ],
+      "Encourage team exercise and weight loss": [
+        61.0,
+        85.0
+      ],
+      "Motivate me with voice prompts": [
+        91.0,
+        36.0
+      ]
+    },
+    "Goal": {
+      "#1 in social fitness cycling software": [
+        90.0,
+        10.0
+      ],
+      "Triple revenue YoY": [
+        85.0,
+        18.0
+      ],
+      "Top rated social fitness cycling apps": [
+        67.0,
+        46.0
+      ],
+      "Largest partner ecosystem": [
+        47.0,
+        36.0
+      ]
+    },
+    "Initiative": {
+      "Enhance Tour de California coverage": [
+        22.0,
+        24.0
+      ],
+      "Localize into global markets": [
+        78.0,
+        58.0
+      ],
+      "Mobile Fredwin Cycling Tracker App upgrades": [
+        35.0,
+        69.0
+      ],
+      "Partner self-serve sponsorship portal and API": [
+        44.0,
+        36.0
+      ],
+      "Support Galileo GPS system": [
+        42.0,
+        54.0
+      ]
+    }
+  },
+  "bars": {
+    "releaseBars": {
+      "iOS v4.23 Release": [
+        3.74,
+        90.37,
+        "rgb(0, 0, 0)"
+      ],
+      "Review product strategy": [
+        3.74,
+        0.53,
+        "rgb(100, 184, 11)"
+      ],
+      "Prioritize customer ideas": [
+        4.28,
+        0.53,
+        "rgb(100, 184, 11)"
+      ],
+      "Add engineering requests": [
+        4.81,
+        0.53,
+        "rgb(100, 184, 11)"
+      ],
+      "Define included features": [
+        5.35,
+        1.6,
+        "rgb(100, 184, 11)"
+      ],
+      "Push based weather alerts": [
+        20.32,
+        4.28,
+        "rgb(1, 115, 207)"
+      ],
+      "Remind users when to fuel during their rides": [
+        20.32,
+        4.28,
+        "rgb(1, 115, 207)"
+      ],
+      "Notify my network when I win a KOM": [
+        34.76,
+        24.06,
+        "rgb(1, 115, 207)"
+      ],
+      "Allow a user to give another Kudos": [
+        36.36,
+        28.34,
+        "rgb(1, 115, 207)"
+      ],
+      "Track my friends in real-time": [
+        42.25,
+        4.28,
+        "rgb(1, 115, 207)"
+      ],
+      "Track required maintenance": [
+        45.99,
+        30.48,
+        "rgb(1, 115, 207)"
+      ],
+      "Save \"Start\" and \"Finish\" and automatically start/stop tracking": [
+        64.71,
+        26.2,
+        "rgb(1, 115, 207)"
+      ],
+      "Navigation for safest routes": [
+        65.24,
+        4.28,
+        "rgb(1, 115, 207)"
+      ],
+      "Review release with product team": [
+        6.03,
+        2.39,
+        "rgb(100, 184, 11)"
+      ],
+      "Development": [
+        7.49,
+        2.67,
+        "rgb(100, 184, 11)"
+      ],
+      "Launch planning": [
+        10.16,
+        1.07,
+        "rgb(100, 184, 11)"
+      ],
+      "Sales and Support training": [
+        10.3,
+        2.39,
+        "rgb(100, 184, 11)"
+      ],
+      "Giro d'Italia Web Release": [
+        14.44,
+        79.68,
+        "rgb(0, 0, 0)"
+      ],
+      "Android v3.24 Release": [
+        14.44,
+        79.68,
+        "rgb(0, 0, 0)"
+      ]
+    },
+    "strategyBars": {
+      "Enhance Tour de California coverage": [
+        17.54,
+        71.93,
+        "rgb(174, 209, 134)"
+      ],
+      "Highlight supporting Local Bike Shops (LBS)": [
+        17.54,
+        11.11,
+        "rgb(123, 186, 52)"
+      ],
+      "Real-time leaderboard": [
+        19.88,
+        12.28,
+        "rgb(123, 186, 52)"
+      ],
+      "Sponsor marketplace": [
+        28.65,
+        3.51,
+        "rgb(123, 186, 52)"
+      ],
+      "Daily sponsor sweepstakes": [
+        34.5,
+        3.51,
+        "rgb(255, 228, 142)"
+      ],
+      "Tour de California history": [
+        34.5,
+        3.51,
+        "rgb(252, 201, 141)"
+      ],
+      "Fan photos of the day": [
+        35.09,
+        11.7,
+        "rgb(177, 212, 245)"
+      ],
+      "TV coverage": [
+        38.01,
+        14.62,
+        "rgb(252, 201, 141)"
+      ],
+      "Spectator guide download": [
+        38.01,
+        11.11,
+        "rgb(177, 212, 245)"
+      ],
+      "Integrate Twitter stream": [
+        40.35,
+        5.85,
+        "rgb(255, 228, 142)"
+      ],
+      "Add section to showcase the Lifestyle Festival that precedes every stage": [
+        53.8,
+        12.28,
+        "rgb(177, 212, 245)"
+      ],
+      "Drilldown maps with stage details": [
+        54.97,
+        3.51,
+        "rgb(191, 176, 207)"
+      ],
+      "Athlete profiles": [
+        69.59,
+        11.7,
+        "rgb(252, 201, 141)"
+      ],
+      "Add search": [
+        77.78,
+        12.28,
+        "rgb(177, 212, 245)"
+      ],
+      "Mobile Fredwin Cycling Tracker App upgrades": [
+        25.73,
+        59.06,
+        "rgb(174, 209, 134)"
+      ],
+      "Localize into global markets": [
+        34.5,
+        49.71,
+        "rgb(255, 228, 142)"
+      ],
+      "Partner self-serve sponsorship portal and API": [
+        71.93,
+        21.05,
+        "rgb(177, 212, 245)"
+      ],
+      "Support Galileo GPS system": [
+        81.29,
+        16.37,
+        "rgb(250, 150, 120)"
+      ]
+    }
+  },
+  "featureRank": [
+    "DEMO-3",
+    "DEMO-2",
+    "DEMO-9",
+    "DEMO-8",
+    "DEMO-7",
+    "DEMO-6",
+    "DEMO-5",
+    "DEMO-4",
+    "DEMO-17",
+    "DEMO-16",
+    "DEMO-15",
+    "DEMO-13",
+    "DEMO-12",
+    "DEMO-11",
+    "DEMO-29",
+    "DEMO-28",
+    "DEMO-27",
+    "DEMO-26",
+    "DEMO-25",
+    "DEMO-22",
+    "DEMO-21",
+    "DEMO-20",
+    "DEMO-19",
+    "DEMO-18",
+    "DEMO-32"
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "featureTable": {
+    "cols": [
+      [
+        "",
+        41
+      ],
+      [
+        "Feature reference #",
+        167
+      ],
+      [
+        "Feature name",
+        135
+      ],
+      [
+        "Feature type",
+        128
+      ],
+      [
+        "Feature status",
+        149
+      ],
+      [
+        "Feature product value score",
+        231
+      ],
+      [
+        "Feature created date",
+        174
+      ],
+      [
+        "",
+        31
+      ]
+    ],
+    "height": 56.96875,
+    "order": [
+      "DEMO-23",
+      "DEMO-2",
+      "DEMO-24",
+      "DEMO-20",
+      "DEMO-16",
+      "DEMO-3",
+      "DEMO-7",
+      "DEMO-12",
+      "DEMO-21",
+      "DEMO-28",
+      "DEMO-6",
+      "DEMO-25",
+      "DEMO-10",
+      "DEMO-5",
+      "DEMO-17",
+      "DEMO-27",
+      "DEMO-11",
+      "DEMO-14",
+      "DEMO-9",
+      "DEMO-22",
+      "DEMO-26",
+      "DEMO-8",
+      "DEMO-19",
+      "DEMO-29",
+      "DEMO-15",
+      "DEMO-13",
+      "DEMO-4",
+      "DEMO-18",
+      "DEMO-30",
+      "DEMO-31",
+      "DEMO-32",
+      "DEMO-33"
+    ]
+  },
+  "ideaTable": {
+    "cols": [
+      [
+        "",
+        41
+      ],
+      [
+        "Idea reference",
+        153
+      ],
+      [
+        "Idea name",
+        116
+      ],
+      [
+        "Idea categories",
+        146
+      ],
+      [
+        "Idea status",
+        159
+      ],
+      [
+        "Workspace name",
+        157
+      ],
+      [
+        "Idea product value score",
+        200
+      ],
+      [
+        "Idea created date",
+        158
+      ],
+      [
+        "Idea votes",
+        117
+      ],
+      [
+        "",
+        35
+      ]
+    ],
+    "order": [
+      "DEMO-I-21",
+      "DEMO-I-20",
+      "DEMO-I-19",
+      "DEMO-I-18",
+      "DEMO-I-17",
+      "DEMO-I-16",
+      "DEMO-I-15",
+      "DEMO-I-14",
+      "DEMO-I-13",
+      "DEMO-I-12",
+      "DEMO-I-11",
+      "DEMO-I-10",
+      "DEMO-I-9",
+      "DEMO-I-8",
+      "DEMO-I-7",
+      "DEMO-I-6",
+      "DEMO-I-5",
+      "DEMO-I-4",
+      "DEMO-I-3",
+      "DEMO-I-2",
+      "DEMO-I-1"
+    ]
+  },
+  "models": [
+    [
+      {
+        "body": "Fredwin Cycling will be a mobile and web-based platform that enables users to track their workouts, connect with other cycling enthusiasts, and participate in virtual group rides and challenges.\n\nThe platform will offer a range of features and services, including:\n\nTracking and analysis tools\n\nSocial networking\n\nVirtual group rides\n\nChallenges and competitions\n\nThe primary revenue stream for the social fitness application will be a premium subscription service. It will be priced on a monthly or annual basis, with discounts for longer-term commitments. The app will also generate revenue through advertising partnerships, sponsorships, and affiliate marketing programs with cycling-related brands and products.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Description",
+        "width": 573
+      },
+      {
+        "body": "User engagement: Engage users by providing them with a fun, social, and interactive platform for tracking their cycling workouts, connecting with others, and participating in virtual group rides and challenges. The more engaged users are with the app, the more likely they will continue using it and recommend it to others.\n\nUser retention: Retain users by continuously improving the app's features and services, addressing user feedback and concerns, and offering personalized recommendations and rewards \n\nBrand awareness: Attract new users and build the app's brand by increasing awareness and visibility through targeted marketing and advertising campaigns, influencer partnerships, and social media outreach.\n\nDifferentiation from competitors: Differentiate our cycling application from other competitive products by offering unique and innovative features, a superior user experience, and a strong community of users and supporters.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Key objectives",
+        "width": 573
+      }
+    ],
+    [
+      {
+        "body": "Cycling enthusiasts\n\nFitness enthusiasts\n\nCasual cyclists\n\nHealth-conscious individuals",
+        "color": "rgb(51, 51, 51)",
+        "name": "Customer targets",
+        "width": 573
+      },
+      {
+        "body": "Lack of motivation\n\nLimited time and resources\n\nLack of accountability\n\nLack of community",
+        "color": "rgb(51, 51, 51)",
+        "name": "Customer challenges",
+        "width": 573
+      },
+      {
+        "body": "Fredwin Cycling will:\n\nHelp users stay motivated and committed to their fitness goals\n\nSupport users with a flexible and convenient way to stay active\n\nProvide users with accountability by tracking their progress\n\nExcite users with a built-in social fitness network of cycling enthusiasts",
+        "color": "rgb(51, 51, 51)",
+        "name": "Our solution",
+        "width": 279
+      },
+      {
+        "body": "Social interaction and community building\n\nPersonalized coaching and rewards based on user performance\n\nA flexible and convenient platform that accommodates users' busy schedules\n\nA variety of virtual group rides, challenges, and competitions that keep workouts fresh",
+        "color": "rgb(51, 51, 51)",
+        "name": "Our value",
+        "width": 160
+      },
+      {
+        "body": "Freemium model — premium pricing is TBD",
+        "color": "rgb(51, 51, 51)",
+        "name": "Our pricing",
+        "width": 95
+      }
+    ],
+    [
+      {
+        "body": "Fredwin Cycling helps users stay motivated, connected, and on track with their fitness goals. Through personalized coaching, virtual group rides, and performance rewards, the social fitness app creates a supportive and fun environment — encouraging cyclists to pedal themselves to new heights.\n\nBoth web-based and mobile, Fredwin Cycling is flexible and convenient, allowing users to participate in virtual group rides and challenges from anywhere, at any time. Whether you're a seasoned cyclist or just starting out, this app is the perfect cycling companion to stay active, engaged, and inspired.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Our messaging",
+        "width": 298
+      },
+      {
+        "body": "Social media: Leverage social media platforms such as Facebook, Instagram, and Twitter to reach potential customers, promote new features and benefits, and build a community of users.\n\nInfluencer marketing: Partner with influential fitness bloggers, athletes, and other social media personalities to help build credibility and reach a wider audience.\n\nEmail marketing: Use email campaigns to communicate app updates, promotions, and other relevant information.\n\nApp store optimization (ASO): Optimize the app's metadata and content within app stores to increase visibility and drive downloads.\n\nPaid advertising: Use paid advertising channels such as Google Ads, Facebook Ads, or influencer sponsorships to reach a targeted audience.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Go-to-Market",
+        "width": 298
+      }
+    ],
+    [
+      {
+        "body": "Costs are currently being forecasted.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Investment required",
+        "width": 298
+      },
+      {
+        "body": "Expand features and functionality: Help retain existing users and attract new ones. For example, adding new workouts, tracking metrics, and social fitness features can drive engagement and user growth.\n\nLeverage user-generated content: Promote users' workout experiences and achievements on social media to help increase brand awareness and drive user growth through word-of-mouth.\n\nDevelop strategic partnerships: Partner with companies and organizations in the fitness and wellness space to increase brand awareness and user-growth through cross-promotion and joint-marketing initiatives.\n\nOffer promotions and incentives: Promotions and incentives, such as free trial periods or referral bonuses, can elevate user growth and increase retention.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Growth opportunity",
+        "width": 298
+      }
+    ]
+  ],
+  "positioning": [
+    [
+      {
+        "body": "Our vision is to revolutionize the cycling industry by providing a cutting-edge software platform that empowers cyclists of all levels to achieve their training goals, connect with like-minded individuals, and create unforgettable cycling experiences.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Vision",
+        "width": 605
+      }
+    ],
+    [
+      {
+        "body": "Our mission is to empower cyclists worldwide. Fredwin Cycling is an intuitive software platform that will optimize training outcomes and foster a sense of community between cyclists. Our commitment to innovation, excellence, and user satisfaction drives us to continuously improve our product and deliver unparalleled value to our customers.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Mission",
+        "width": 605
+      }
+    ],
+    [
+      {
+        "body": "Sports and fitness technology",
+        "color": "rgb(51, 51, 51)",
+        "name": "Category",
+        "width": 573
+      },
+      {
+        "body": "Ride stronger. Ride smarter. Ride together.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Tagline",
+        "width": 279
+      }
+    ],
+    [
+      {
+        "body": "Lack of motivation\n\n﻿\n\n\n﻿\n\n\nFinding the motivation to cycle regularly and/or improve performance is a struggle for many. Boredom, lack of structure and accountability, and isolation all feed into a decrease in motivation. Fredwin software can help through an engaging training program that adapts to individual needs and builds community through group challenges and social features.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Customer challenge #1",
+        "width": 195
+      },
+      {
+        "body": "Inadequate training\n\n﻿\n\n\n﻿\n\n\nSome cyclists struggle to make progress towards their goals because they do not have access to a coach or do not know how to structure their workouts effectively. Our software can provide customized training plans based on their goals, fitness level, and schedule. We can also share real-time feedback and analytics, helping users optimize their training.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Customer challenge #2",
+        "width": 195
+      },
+      {
+        "body": "Safety concerns\n\n﻿\n\n\n﻿\n\n\nNavigating unfamiliar routes and sharing the road with cars and other vehicles can be treacherous. We can help by providing route recommendations and turn-by-turn navigation. Through social fitness, cyclists can also connect with other riders in their area, forming a safety network of their own. Fredwin Cycling will also feature safe cycling practices — such as visibility alerts, helmet reminders, and weather warnings.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Customer challenge #3",
+        "width": 195
+      }
+    ],
+    [
+      {
+        "body": "Personalized training\n\n﻿\n\n\n﻿\n\n\nBy leveraging advanced algorithms and data analytics, we provide customized workout recommendations and real-time feedback to help users achieve results.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Company differentiator #1",
+        "width": 195
+      },
+      {
+        "body": "Community building\n\n﻿\n\n\n﻿\n\n\nWe help users connect with other cyclists in their area, participate in group rides and challenges, and share their cycling experiences — fostering a sense of belonging and social connection.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Company differentiator #2",
+        "width": 195
+      },
+      {
+        "body": "Cutting-edge technology\n\n﻿\n\n\n﻿\n\n\nWe build features that are not available anywhere else. Our software offers augmented reality training simulations, integration with wearable devices, and machine learning algorithms that adapt users' desired outcomes.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Company differentiator #3",
+        "width": 195
+      }
+    ],
+    [
+      {
+        "body": "Adaptive training plans\n\n﻿\n\n\n﻿\n\n\nAs the user completes workouts and provides feedback on their performance, the software can adapt the training plan to better suit their needs, helping them achieve their goals more effectively.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Product differentiator #1",
+        "width": 195
+      },
+      {
+        "body": "Advanced analytics\n\n﻿\n\n\n﻿\n\n\nProvide detailed insights into the user's cycling performance, such as power output, heart rate variability, cadence, and more. Present data in a user-friendly format that enables the user to understand and act on the information.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Product differentiator #2",
+        "width": 195
+      },
+      {
+        "body": "Social features\n\n﻿\n\n\n﻿\n\n\nSocial features like group rides, virtual races, leaderboards, and more, all create community and motivate users to keep pushing. By emphasizing the social aspects of cycling and creating a platform for users to connect and engage with each other, we can differentiate from our competitors.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Product differentiator #3",
+        "width": 195
+      }
+    ],
+    [
+      {
+        "body": "We take an innovative approach to cycling — incorporating cutting-edge technology and advanced algorithms to create a personalized and effective training experience for users.\n\nWe empower users to reach their cycling goals — by providing the tools, support, and community needed to succeed and achieve their full potential on the bike.\n\nWe emphasize connection — through a sense of belonging and shared purpose. We create a loyal following of cycling enthusiasts who feel part of a larger movement.\n\nWe make cycling accessible — by providing personalized training plans and social features that cater to a wide range of users and democratize the cycling experience.\n\nWe believe in fun — creating a positive and engaging experience that keeps users motivated and inspired. We make cycling feel less like a chore and more like a reward.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Brand essence",
+        "width": 605
+      }
+    ],
+    [
+      {
+        "body": "Fredwin Cycling empowers cyclists of all levels to achieve their goals, connect with a like-minded community, and enjoy every moment on their bike. Our innovative software combines advanced algorithms, personalized training plans, and interactive social features to create a fun and effective cycling experience. Whether you are a professional cyclist looking to optimize your performance or a recreational rider seeking to improve your fitness and connect with others, our software can take your cycling to the next level.",
+        "color": "rgb(51, 51, 51)",
+        "name": "Boilerplate",
+        "width": 605
+      }
+    ]
+  ]
+}

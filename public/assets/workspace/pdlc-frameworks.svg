@@ -1,0 +1,51 @@
+<svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="278" height="218" rx="7" fill="#EBF6FF" stroke="#B1D4F5" stroke-width="2"/>
+<rect y="33" width="280" height="2" fill="#B1D4F5"/>
+<rect opacity="0.550804" x="16" y="12" width="50" height="5" rx="2.5" fill="#5CA5E0"/>
+<rect x="16" y="21" width="30" height="3" rx="1.5" fill="#96C3EE"/>
+<path d="M48.5 34V218.5" stroke="#B1D4F5" stroke-width="2"/>
+<g clip-path="url(#clip0_1327_35494)">
+<rect x="67" y="70" width="55" height="18" rx="2" fill="white" stroke="#F7F7F7" stroke-width="2"/>
+<rect x="67" y="70" width="3" height="18" fill="#F0D236"/>
+<rect x="75" y="75" width="39" height="3" rx="1.5" fill="#F7DC52"/>
+<rect x="75" y="80" width="23" height="3" rx="1.5" fill="#FFF1A3"/>
+</g>
+<path d="M122 78.5C121.724 78.5 121.5 78.7239 121.5 79C121.5 79.2761 121.724 79.5 122 79.5V78.5ZM160.646 99.3536C160.842 99.5488 161.158 99.5488 161.354 99.3536L164.536 96.1716C164.731 95.9763 164.731 95.6597 164.536 95.4645C164.34 95.2692 164.024 95.2692 163.828 95.4645L161 98.2929L158.172 95.4645C157.976 95.2692 157.66 95.2692 157.464 95.4645C157.269 95.6597 157.269 95.9763 157.464 96.1716L160.646 99.3536ZM122 79.5H159V78.5H122V79.5ZM160.5 81V99H161.5V81H160.5ZM159 79.5C159.828 79.5 160.5 80.1716 160.5 81H161.5C161.5 79.6193 160.381 78.5 159 78.5V79.5Z" fill="#96C3EE"/>
+<path d="M197 110.5C196.724 110.5 196.5 110.724 196.5 111C196.5 111.276 196.724 111.5 197 111.5V110.5ZM231.646 129.354C231.842 129.549 232.158 129.549 232.354 129.354L235.536 126.172C235.731 125.976 235.731 125.66 235.536 125.464C235.34 125.269 235.024 125.269 234.828 125.464L232 128.293L229.172 125.464C228.976 125.269 228.66 125.269 228.464 125.464C228.269 125.66 228.269 125.976 228.464 126.172L231.646 129.354ZM197 111.5H230V110.5H197V111.5ZM231.5 113V129H232.5V113H231.5ZM230 111.5C230.828 111.5 231.5 112.172 231.5 113H232.5C232.5 111.619 231.381 110.5 230 110.5V111.5Z" fill="#96C3EE"/>
+<g clip-path="url(#clip1_1327_35494)">
+<rect x="127" y="102" width="70" height="18" rx="2" fill="white" stroke="#F7F7F7" stroke-width="2"/>
+<rect x="127" y="102" width="3" height="18" fill="#24CF87"/>
+<rect x="135" y="107" width="39" height="3" rx="1.5" fill="#24CF87"/>
+<rect x="135" y="112" width="23" height="3" rx="1.5" fill="#C2FFE5"/>
+</g>
+<g clip-path="url(#clip2_1327_35494)">
+<rect x="205" y="134" width="55" height="18" rx="2" fill="white" stroke="#F7F7F7" stroke-width="2"/>
+<rect x="205" y="134" width="3" height="18" fill="#29CFCF"/>
+<rect x="213" y="139" width="39" height="3" rx="1.5" fill="#29CFCF"/>
+<rect x="213" y="144" width="23" height="3" rx="1.5" fill="#C2FFE5"/>
+</g>
+<g clip-path="url(#clip3_1327_35494)">
+<rect x="127" y="166" width="70" height="18" rx="2" fill="white" stroke="#F7F7F7" stroke-width="2"/>
+<rect x="127" y="166" width="3" height="18" fill="#B27EFA"/>
+<rect x="135" y="171" width="39" height="3" rx="1.5" fill="#B27EFA"/>
+<rect x="135" y="176" width="23" height="3" rx="1.5" fill="#D7BAFF"/>
+</g>
+<path d="M161.646 162.354C161.842 162.549 162.158 162.549 162.354 162.354L165.536 159.172C165.731 158.976 165.731 158.66 165.536 158.464C165.34 158.269 165.024 158.269 164.828 158.464L162 161.293L159.172 158.464C158.976 158.269 158.66 158.269 158.464 158.464C158.269 158.66 158.269 158.976 158.464 159.172L161.646 162.354ZM161.5 120L161.5 162L162.5 162L162.5 120L161.5 120Z" fill="#96C3EE"/>
+<rect x="8" y="42" width="33" height="12" rx="2" fill="#B1D4F5"/>
+<rect x="8" y="61" width="33" height="12" rx="2" fill="#B1D4F5"/>
+<rect x="8" y="80" width="33" height="12" rx="2" fill="#B1D4F5"/>
+<defs>
+<clipPath id="clip0_1327_35494">
+<rect x="67" y="70" width="55" height="18" rx="2" fill="white"/>
+</clipPath>
+<clipPath id="clip1_1327_35494">
+<rect x="127" y="102" width="70" height="18" rx="2" fill="white"/>
+</clipPath>
+<clipPath id="clip2_1327_35494">
+<rect x="205" y="134" width="55" height="18" rx="2" fill="white"/>
+</clipPath>
+<clipPath id="clip3_1327_35494">
+<rect x="127" y="166" width="70" height="18" rx="2" fill="white"/>
+</clipPath>
+</defs>
+</svg>

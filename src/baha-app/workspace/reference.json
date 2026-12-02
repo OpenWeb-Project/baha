@@ -1,0 +1,1354 @@
+{
+  "strategy/overview": {
+    "text": "Workspace\nDEMO\nCreated by Rahul Singh on Nov 27, 2026\nFredwin Cycling Product (Demo)\n\nFredwin Cycling is the flagship software product for Fredwin Software. It enables competitive and recreational cyclists to train harder, connect with friends, and enjoy every moment on their bike. It was our first product and enables cycling aficionados to experience what we call social fitness -- connecting and competing with each other via mobile and online apps. \n\n Saving\n Unable to save\nAdd whiteboard  Attach files\nRELATED\n14\nHISTORY\nGoals 4\nStatus\nAll\n Workspace\n\t\nName\n\t\nStatus\n\nFredwin Cycling Product (Demo)\t #1 in social fitness cycling software\t\nOn track\n\nFredwin Cycling Product (Demo)\t Triple revenue YoY\t\nSome progress\n\nFredwin Cycling Product (Demo)\t Top rated social fitness cycling apps\t\nAt risk\n\nFredwin Cycling Product (Demo)\t Largest partner ecosystem\t\nOn track\nView in report\nInitiatives 5\nStatus\nAll\n Reference #\n\t\nName\n\t\nStart date\n\t\nEnd date\n\t\nStatus\n\nDEMO-S-1\tEnhance Tour de California coverage\tDec 1, 2026\tMay 20, 2027\t\nOn track\n\nDEMO-S-2\tLocalize into global markets\tJan 9, 2027\tMay 9, 2027\t\nSome progress\n\nDEMO-S-3\tMobile Fredwin Cycling Tracker App upgrades\tDec 19, 2026\tMay 10, 2027\t\nOn track\n\nDEMO-S-4\tPartner self-serve sponsorship portal and API\tApr 9, 2027\tMay 28, 2027\t\nNot started\n\nDEMO-S-5\tSupport Galileo GPS system\tMay 1, 2027\tJun 9, 2027\t\nAt risk\nView in report\nReleases 5\nStatus\nAll\n Reference #\n\t\nName\n\t\nPending features\n\t\nCompleted features\n\t\nStatus\n\nDEMO-R-1\tWhat's next\t2\t2\t\nUnder consideration\n\nDEMO-R-2\tTour de CA Web Release\t10\t2\t\nShipped\n\nDEMO-R-3\tiOS v4.23 Release\t6\t2\t\nUnder consideration\n\nDEMO-R-4\tGiro d'Italia Web Release\t6\t0\t\nUnder consideration\n\nDEMO-R-5\tAndroid v3.24 Release\t2\t0\t\nUnder consideration\nView in report\nProduct line\n\t\nFredwin Software (Demo)\n\n\nOwners\n\t\n\n\nWatchers\n\t\nNo watchers\n\n\nColor\n\t\n\n\nLogo \n\t\nChoose logo\nAdd custom field",
+    "headings": [
+      ["H4", "Goals 4"],
+      ["H4", "Initiatives 5"],
+      ["H4", "Releases 5"]
+    ],
+    "tables": [
+      [
+        ["Workspace", "Name", "Status"],
+        [
+          "Fredwin Cycling Product (Demo)",
+          "#1 in social fitness cycling software",
+          "On track"
+        ],
+        [
+          "Fredwin Cycling Product (Demo)",
+          "Triple revenue YoY",
+          "Some progress"
+        ],
+        [
+          "Fredwin Cycling Product (Demo)",
+          "Top rated social fitness cycling apps",
+          "At risk"
+        ],
+        [
+          "Fredwin Cycling Product (Demo)",
+          "Largest partner ecosystem",
+          "On track"
+        ]
+      ],
+      [
+        ["Reference #", "Name", "Start date", "End date", "Status"],
+        [
+          "DEMO-S-1",
+          "Enhance Tour de California coverage",
+          "Dec 1, 2026",
+          "May 20, 2027",
+          "On track"
+        ],
+        [
+          "DEMO-S-2",
+          "Localize into global markets",
+          "Jan 9, 2027",
+          "May 9, 2027",
+          "Some progress"
+        ],
+        [
+          "DEMO-S-3",
+          "Mobile Fredwin Cycling Tracker App upgrades",
+          "Dec 19, 2026",
+          "May 10, 2027",
+          "On track"
+        ],
+        [
+          "DEMO-S-4",
+          "Partner self-serve sponsorship portal and API",
+          "Apr 9, 2027",
+          "May 28, 2027",
+          "Not started"
+        ],
+        [
+          "DEMO-S-5",
+          "Support Galileo GPS system",
+          "May 1, 2027",
+          "Jun 9, 2027",
+          "At risk"
+        ]
+      ],
+      [
+        [
+          "Reference #",
+          "Name",
+          "Pending features",
+          "Completed features",
+          "Status"
+        ],
+        ["DEMO-R-1", "What's next", "2", "2", "Under consideration"],
+        ["DEMO-R-2", "Tour de CA Web Release", "10", "2", "Shipped"],
+        ["DEMO-R-3", "iOS v4.23 Release", "6", "2", "Under consideration"],
+        [
+          "DEMO-R-4",
+          "Giro d'Italia Web Release",
+          "6",
+          "0",
+          "Under consideration"
+        ],
+        ["DEMO-R-5", "Android v3.24 Release", "2", "0", "Under consideration"]
+      ],
+      [
+        ["Product line", "Fredwin Software (Demo)"],
+        ["Owners", ""],
+        ["Watchers", "No watchers"],
+        ["Color", ""],
+        ["Logo", "Choose logo"]
+      ]
+    ],
+    "title": "DEMO Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "strategy/vision": {
+    "text": "Strategic vision\nGraphic type: Circles\nCenter\nVision\nActive\nCustomer Challenge\nOur Strengths\nPersonas\nMarket\nCompetitors\nHidden\nGo-To-Market\nPositioning\nOur Weaknesses\nAdd component\nVISION\n#1 Social Fitness Cycling Application\nCUSTOMER CHALLENGE\nLack of motivation, inadequate training, safety concerns\nOUR STRENGTHS\nExperts in social fitness and cycling\nPERSONAS\nCompetitive cyclists and recreational riders\nMARKET\n+100m\nCOMPETITORS\nCyclometers and GPS units",
+    "headings": [
+      ["H1", "Strategic vision"],
+      ["H2", "Center"],
+      ["H2", "Active"],
+      ["H2", "Hidden"]
+    ],
+    "tables": [],
+    "title": "Vision for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "strategy/models": {
+    "text": "Strategic models\nAdd model\nModel type: Any\nTime frame: Any\nStrategic models\nBaha business model canvas — Fredwin Cycling\nTYPE\nBusiness\nAdd component\n\nFredwin Cycling will be a mobile and web-based platform that enables users to track their workouts, connect with other cycling enthusiasts, and participate in virtual group rides and challenges.\n\nThe platform will offer a range of features and services, including:\n\nTracking and analysis tools\n\nSocial networking\n\nVirtual group rides\n\nChallenges and competitions\n\nThe primary revenue stream for the social fitness application will be a premium subscription service. It will be priced on a monthly or annual basis, with discounts for longer-term commitments. The app will also generate revenue through advertising partnerships, sponsorships, and affiliate marketing programs with cycling-related brands and products.\n\n Saving\n Unable to save\n\nUser engagement: Engage users by providing them with a fun, social, and interactive platform for tracking their cycling workouts, connecting with others, and participating in virtual group rides and challenges. The more engaged users are with the app, the more likely they will continue using it and recommend it to others.\n\nUser retention: Retain users by continuously improving the app's features and services, addressing user feedback and concerns, and offering personalized recommendations and rewards \n\nBrand awareness: Attract new users and build the app's brand by increasing awareness and visibility through targeted marketing and advertising campaigns, influencer partnerships, and social media outreach.\n\nDifferentiation from competitors: Differentiate our cycling application from other competitive products by offering unique and innovative features, a superior user experience, and a strong community of users and supporters.\n\n Saving\n Unable to save\n\nCycling enthusiasts\n\nFitness enthusiasts\n\nCasual cyclists\n\nHealth-conscious individuals\n\n Saving\n Unable to save\n\nLack of motivation\n\nLimited time and resources\n\nLack of accountability\n\nLack of community\n\n Saving\n Unable to save\n\nFredwin Cycling will:\n\nHelp users stay motivated and committed to their fitness goals\n\nSupport users with a flexible and convenient way to stay active\n\nProvide users with accountability by tracking their progress\n\nExcite users with a built-in social fitness network of cycling enthusiasts\n\n Saving\n Unable to save\n\nSocial interaction and community building\n\nPersonalized coaching and rewards based on user performance\n\nA flexible and convenient platform that accommodates users' busy schedules\n\nA variety of virtual group rides, challenges, and competitions that keep workouts fresh\n\n Saving\n Unable to save\n\nFreemium model — premium pricing is TBD\n\n Saving\n Unable to save\n\nFredwin Cycling helps users stay motivated, connected, and on track with their fitness goals. Through personalized coaching, virtual group rides, and performance rewards, the social fitness app creates a supportive and fun environment — encouraging cyclists to pedal themselves to new heights.\n\nBoth web-based and mobile, Fredwin Cycling is flexible and convenient, allowing users to participate in virtual group rides and challenges from anywhere, at any time. Whether you're a seasoned cyclist or just starting out, this app is the perfect cycling companion to stay active, engaged, and inspired.\n\n Saving\n Unable to save\n\nSocial media: Leverage social media platforms such as Facebook, Instagram, and Twitter to reach potential customers, promote new features and benefits, and build a community of users.\n\nInfluencer marketing: Partner with influential fitness bloggers, athletes, and other social media personalities to help build credibility and reach a wider audience.\n\nEmail marketing: Use email campaigns to communicate app updates, promotions, and other relevant information.\n\nApp store optimization (ASO): Optimize the app's metadata and content within app stores to increase visibility and drive downloads.\n\nPaid advertising: Use paid advertising channels such as Google Ads, Facebook Ads, or influencer sponsorships to reach a targeted audience.\n\n Saving\n Unable to save\n\nCosts are currently being forecasted.\n\n Saving\n Unable to save\n\nExpand features and functionality: Help retain existing users and attract new ones. For example, adding new workouts, tracking metrics, and social fitness features can drive engagement and user growth.\n\nLeverage user-generated content: Promote users' workout experiences and achievements on social media to help increase brand awareness and drive user growth through word-of-mouth.\n\nDevelop strategic partnerships: Partner with companies and organizations in the fitness and wellness space to increase brand awareness and user-growth through cross-promotion and joint-marketing initiatives.\n\nOffer promotions and incentives: Promotions and incentives, such as free trial periods or referral bonuses, can elevate user growth and increase retention.\n\n Saving\n Unable to save",
+    "headings": [
+      ["H1", "Strategic models"],
+      ["H3", "Baha business model canvas — Fredwin Cycling"]
+    ],
+    "tables": [],
+    "title": "Baha business model canvas — Fredwin Cycling",
+    "images": []
+  },
+  "strategy/positioning": {
+    "text": "Strategic positioning\nAdd positioning\nPositioning type: Any\nTime frame: Any\nStrategic positioning models\nBaha positioning template — Fredwin Cycling\nTYPE\nBusiness\nAdd component\n\nOur vision is to revolutionize the cycling industry by providing a cutting-edge software platform that empowers cyclists of all levels to achieve their training goals, connect with like-minded individuals, and create unforgettable cycling experiences.\n\n Saving\n Unable to save\n\nOur mission is to empower cyclists worldwide. Fredwin Cycling is an intuitive software platform that will optimize training outcomes and foster a sense of community between cyclists. Our commitment to innovation, excellence, and user satisfaction drives us to continuously improve our product and deliver unparalleled value to our customers.\n\n Saving\n Unable to save\n\nSports and fitness technology\n\n Saving\n Unable to save\n\nRide stronger. Ride smarter. Ride together.\n\n Saving\n Unable to save\n\nLack of motivation\n\n﻿\n\n\n﻿\n\n\nFinding the motivation to cycle regularly and/or improve performance is a struggle for many. Boredom, lack of structure and accountability, and isolation all feed into a decrease in motivation. Fredwin software can help through an engaging training program that adapts to individual needs and builds community through group challenges and social features.\n\n Saving\n Unable to save\n\nInadequate training\n\n﻿\n\n\n﻿\n\n\nSome cyclists struggle to make progress towards their goals because they do not have access to a coach or do not know how to structure their workouts effectively. Our software can provide customized training plans based on their goals, fitness level, and schedule. We can also share real-time feedback and analytics, helping users optimize their training.\n\n Saving\n Unable to save\n\nSafety concerns\n\n﻿\n\n\n﻿\n\n\nNavigating unfamiliar routes and sharing the road with cars and other vehicles can be treacherous. We can help by providing route recommendations and turn-by-turn navigation. Through social fitness, cyclists can also connect with other riders in their area, forming a safety network of their own. Fredwin Cycling will also feature safe cycling practices — such as visibility alerts, helmet reminders, and weather warnings.\n\n Saving\n Unable to save\n\nPersonalized training\n\n﻿\n\n\n﻿\n\n\nBy leveraging advanced algorithms and data analytics, we provide customized workout recommendations and real-time feedback to help users achieve results.\n\n Saving\n Unable to save\n\nCommunity building\n\n﻿\n\n\n﻿\n\n\nWe help users connect with other cyclists in their area, participate in group rides and challenges, and share their cycling experiences — fostering a sense of belonging and social connection.\n\n Saving\n Unable to save\n\nCutting-edge technology\n\n﻿\n\n\n﻿\n\n\nWe build features that are not available anywhere else. Our software offers augmented reality training simulations, integration with wearable devices, and machine learning algorithms that adapt users' desired outcomes.\n\n Saving\n Unable to save\n\nAdaptive training plans\n\n﻿\n\n\n﻿\n\n\nAs the user completes workouts and provides feedback on their performance, the software can adapt the training plan to better suit their needs, helping them achieve their goals more effectively.\n\n Saving\n Unable to save\n\nAdvanced analytics\n\n﻿\n\n\n﻿\n\n\nProvide detailed insights into the user's cycling performance, such as power output, heart rate variability, cadence, and more. Present data in a user-friendly format that enables the user to understand and act on the information.\n\n Saving\n Unable to save\n\nSocial features\n\n﻿\n\n\n﻿\n\n\nSocial features like group rides, virtual races, leaderboards, and more, all create community and motivate users to keep pushing. By emphasizing the social aspects of cycling and creating a platform for users to connect and engage with each other, we can differentiate from our competitors.\n\n Saving\n Unable to save\n\nWe take an innovative approach to cycling — incorporating cutting-edge technology and advanced algorithms to create a personalized and effective training experience for users.\n\nWe empower users to reach their cycling goals — by providing the tools, support, and community needed to succeed and achieve their full potential on the bike.\n\nWe emphasize connection — through a sense of belonging and shared purpose. We create a loyal following of cycling enthusiasts who feel part of a larger movement.\n\nWe make cycling accessible — by providing personalized training plans and social features that cater to a wide range of users and democratize the cycling experience.\n\nWe believe in fun — creating a positive and engaging experience that keeps users motivated and inspired. We make cycling feel less like a chore and more like a reward.\n\n Saving\n Unable to save\n\nFredwin Cycling empowers cyclists of all levels to achieve their goals, connect with a like-minded community, and enjoy every moment on their bike. Our innovative software combines advanced algorithms, personalized training plans, and interactive social features to create a fun and effective cycling experience. Whether you are a professional cyclist looking to optimize your performance or a recreational rider seeking to improve your fitness and connect with others, our software can take your cycling to the next level.\n\n Saving\n Unable to save",
+    "headings": [
+      ["H1", "Strategic positioning"],
+      ["H3", "Baha positioning template — Fredwin Cycling"]
+    ],
+    "tables": [],
+    "title": "Baha positioning template — Fredwin Cycling",
+    "images": []
+  },
+  "strategy/personas": {
+    "text": "Strategic personas\nAdd persona\nInherited personas\nFredwin Software (Demo)\nPaul\nClick to upload image\nLikes\n\nTracking all workouts and sharing the data with his coach. Integrating heart rate and wattage information and comparing his efforts over time. Auto uploads of data when he returns home. Being the first to own new gadgets.\n\nDislikes\n\nLoss of GPS signal, poor battery life, manually having to upload data, and stopping to send texts.\n\nTrusts information from\n\nTeam members, coaches, and trainers\n\nInfluence\n\nJunior team members, local club pros, and cyclists in local group rides\n\n \n“\nPRODUCT KNOWLEDGE\nHigh\nEDUCATION\n\nCollege graduate\n\nEXPERIENCE\n15 years\nAbout\n\nPaul is a Cat. 1 road racer. He is paid to ride on a team and competes in dozens of races a year. He considers cycling his full-time job, but does work part-time to help supplement his income.\n\nPaul and his trainers track and analyze every workout. They pay close attention to the data to ensure that is getting stronger during the racing season and that he gets the rest he needs to recover. The only way they can achieve this is by ensuring that they capture effort, distance, and power data from every ride.\n\nBut Paul wants more. He is looking for every advantage and is eager to try new devices to help him get it and more enjoyment from the countless hours he spends riding. He is an early adopter of new cycling devices and technology in general.\n\n \nGoals\n\nJoining a high profile team\n\nRacing in Europe\n\nStaying healthy\n\nChallenges\n\nBalancing work and racing\n\nOptimizing nutrition and training based on data\n\nChoosing the right equipment (beyond what the team supplies)\n\nResponsibilities\n\nBeing fit\n\nWinning races\n\nMentoring junior team members\n\nSkills\n\nIdentifying new technology that will give him an edge\n\nAnalyzing performance-related data\n\n ",
+    "headings": [["H1", "Strategic personas"]],
+    "tables": [],
+    "title": "Personas for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "strategy/competitors": {
+    "text": "Strategic competitor\nAdd competitor\nDetails\nInherited competitors\nFredwin Software (Demo)\n360 Tracker\nClick to upload image\nGrowth Rate\n30% YoY\nPricing\n$59/yr\n \nEMPLOYEES\n180\nREVENUE\n$25,000,000\nCUSTOMERS\n420,000 paid\nMission\n\nThe top GPS tracker for every type of lifestyle.\n\nDescription\n\n360 Tracker launched in 2010 and is a market leader in the smartphone based, GPS activity-tracking space. Their products track and analyze active lifestyles across all types of pursuits including: walking, running, cycling, swimming and more. The GPS tracker automatically detects the type of activity and records it without any manual effort. The were one of the first to enter the market and are well known and respected. They have recently started to expand into Asia.\n\nProducts\n\n360 Tracker provides a freemium software application across three mobile platforms. They charge customers for a premium set of features that are offered to enhance the free service. They have achieved the following customer adoption by platform.\n\niPhone app\n\n15M downloads\n\nAndroid app\n\n8M downloads\n\nApple Watch app\n\n220K downloads\n\n \nStrengths\n\nSmartphone based -- no additional hardware required\n\nSupports many different types of activities\n\nRich map integration\n\nProfitable, with substantial funding\n\nWeaknesses\n\nNot specifically focused on cycling\n\nConsumes smartphone battery quickly\n\nNot considered \"professional grade\"\n\nDifficult to view data while riding -- poor frame mounting options\n\nDifferentiators\n\nStrong brand presence\n\nMulti-platform support\n\nExperienced team\n\nRecent News\n\nRaised $30M in funding\n\nLaunched Apple Watch app\n\nHired CEO from Niky wearables\n\n ",
+    "headings": [["H1", "Strategic competitor"]],
+    "tables": [],
+    "title": "Competitors for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "strategy/goals": {
+    "text": "Strategic goals\nVisualize\n4 of 4\n#1 in social fitness cycling software\n+50% market share\nOn track\nTriple revenue YoY\n+$50M revenue\nSome progress\nTop rated social fitness cycling apps\n#1 rated in iOS and Android marketplaces\nAt risk\nLargest partner ecosystem\n+100 partners\nOn track\n Add goal\n \nHigh\nValue\nLow\n\t\t\n\t\n \t\nLow\nEffort\nHigh",
+    "headings": [["H3", "Strategic goals"]],
+    "tables": [
+      [
+        ["High\nValue\nLow", "", ""],
+        ["", ""],
+        ["", "Low\nEffort\nHigh"]
+      ]
+    ],
+    "title": "DEMO-G-1 #1 in social fitness cycling software",
+    "images": []
+  },
+  "strategy/initiatives": {
+    "text": "Initiatives\nVisualize\n5 of 5\nEnhance Tour de California coverage\nOn track\nLocalize into global markets\nSome progress\nMobile Fredwin Cycling Tracker App upgrades\nOn track\nPartner self-serve sponsorship portal and API\nNot started\nSupport Galileo GPS system\nAt risk\n Add initiative\n \nHigh\nValue\nLow\n\t\t\n\t\n \t\nLow\nEffort\nHigh",
+    "headings": [["H3", "Initiatives"]],
+    "tables": [
+      [
+        ["High\nValue\nLow", "", ""],
+        ["", ""],
+        ["", "Low\nEffort\nHigh"]
+      ]
+    ],
+    "title": "Baha",
+    "images": []
+  },
+  "knowledge/documents": {
+    "text": "Workspace documents\nAdd\n🚴‍♂️\nFredwin Cycling product wiki\nBrainstorming meeting [9/10]\nBrainstorm: increase user engagement\nPublish your product information\nLearn more about creating a knowledge base\n🚴‍♂️\nFredwin Cycling product wiki\nShare\n\n﻿\n\nType your note here\n\n Saving\n Unable to save\nAdd whiteboard  Attach files\nFolders\n🎯 Strategic planning\nThis space is where we build-out early stage product plans for quarterly roadmap planning.\nQ1 prioritization\nProduct team meeting: 01/19\nBrainstorm — increasing user engagement\n3 documents\n👥 Team processes\nInternal workflows for security review, bug submission, prioritization and more.\n🐛\nHow to report a bug\n⭐\nInterview best practices\n2 documents\nOVERVIEW\nCOMMENTS\nTO-DOS\nRELATED\nHISTORY\nWatchers\n\t\nRahul Singh\n\n\nDate\n\t\n \n\n\nTags\n\t\nAdd tags\nAdd custom field",
+    "headings": [
+      ["H1", "Workspace documents"],
+      ["H1", "Fredwin Cycling product wiki"],
+      ["H2", "Folders"]
+    ],
+    "tables": [
+      [
+        ["Watchers", "Rahul Singh"],
+        ["Date", ""],
+        ["Tags", "Add tags"]
+      ]
+    ],
+    "title": "Fredwin Cycling product wiki",
+    "images": []
+  },
+  "knowledge/whiteboards": {
+    "text": "Workspace documents\nAdd\n🚴‍♂️\nFredwin Cycling product wiki\nBrainstorming meeting [9/10]\nBrainstorm: increase user engagement\nCreate a whiteboard\nSee all templates\n\nBring the team together to brainstorm ideas, organize by theme, and identify the best solutions\n\nUse template\nSee details\n\nEvaluate options based on value and effort to identify what to work on next\n\nUse template\nSee details\n\nExplore foundational questions about your business and refine your product strategy\n\nUse template\nSee details\n\nSee how your product stacks up against competitors\n\nUse template\nSee details\n\nCreate a clear, step-by-step view of your workflow\n\nUse template\nSee details\n\nCompare competing products side by side to inform strategic decisions\n\nUse template\nSee details\n\nArticulate the key benefits of your product and the problem it solves\n\nUse template\nSee details\n\nCoordinate delivery across multiple agile teams with four program increment (PI) planning templates\n\nUse template\nSee details\n\nReflect as a team and plan improvements for your next sprint\n\nUse template\nSee details\n\nIdentify internal and external factors that could impact the success of your business or product\n\nUse template\nSee details\n\nOrganize product work around the user journey\n\nUse template\nSee details",
+    "headings": [["H1", "Workspace documents"]],
+    "tables": [],
+    "title": "Baha",
+    "images": [
+      ["Brainstorming session", ""],
+      ["2x2 prioritization matrix", ""],
+      ["Business model", ""],
+      ["Competitive analysis", ""],
+      ["Process flow diagram", ""],
+      ["Product comparison chart", ""],
+      ["Product positioning", ""],
+      ["SAFe® PI planning", ""],
+      ["Sprint retrospective", ""],
+      ["SWOT analysis", ""],
+      ["User story map", ""]
+    ]
+  },
+  "knowledge/prototypes": {
+    "text": "Workspace documents\nAdd\n🚴‍♂️\nFredwin Cycling product wiki\nBrainstorming meeting [9/10]\nBrainstorm: increase user engagement\nCreate a prototype with Baha\n\nChat with Baha, our AI assistant to generate your prototype in seconds.\n\nCreate prototype",
+    "headings": [
+      ["H1", "Workspace documents"],
+      ["H3", "Create a prototype with Baha"]
+    ],
+    "tables": [],
+    "title": "Baha",
+    "images": [["Create a prototype with Baha", "prototype-illustration.svg"]]
+  },
+  "knowledge/management": {
+    "text": "Explore Baha Knowledge Advanced\n\nGo from planning lovable software to sharing how it works with colleagues and customers in one place.\n\nTry free for 14 days \nRequest a demo\nShare product information\n\nCreate self-serve knowledge bases for colleagues and customers to improve adoption of your products — without a heavy lift.\n\nSet up a knowledge base in minutes\n\nPublish product information — such as technical guides, how-to articles, and best practices — in a knowledge base. Share the link publicly with an unlimited number of users or control access using single sign-on (SSO) or a password. Embed the knowledge base directly in your application and auto-translate it into 70+ languages to help everyone get the answers they need, fast.\n\nShowcase your brand\n\nIt is important for a knowledge base to represent your company and product. That is why we make it easy to customize the title and URL of each site you publish. You can also include your company logo, set a theme color, and tailor the font to match your identity. Add a header and footer with links to important resources — like your ideas portal and system status — for easy navigation.\n\nStreamline document workflows\n\nDraft and publish content faster. Use Baha, the AI assistant, to create new articles or update existing ones directly from feature descriptions. Reuse content with snippets to stay consistent across documents. Make changes instantly viewable in your knowledge base or keep them in draft status until ready. Streamline reviews with custom approval workflows, monitor publishing status at a glance, and bulk publish updates to save time.\n\nEnable AI-powered search\n\nHelp customers and teammates find answers faster. Users can chat with AI to ask questions and get an instant response based on information in your knowledge base articles. The output includes a helpful summary alongside links to the source content. From there, users can ask follow-up questions or click on a relevant article to learn more.\n\nShare product updates\n\nKeep your community informed of the latest announcements. You can already auto-generate release notes in Baha Roadmaps using Baha and format them using a pre-defined template. Take it a step further and publish your release notes directly to your knowledge base in record time.\n\nAnalyze knowledge base performance\n\nUse built-in reports to understand what documentation people actually use and prioritize improvements. Analyze page views to see which articles people rely on the most. Monitor search volumes, review the top queries, and see which ones have no results to spot coverage gaps. You can also collect user ratings and review reader comments to gauge helpfulness and guide improvements.\n\nScale product knowledge\n\nBaha Knowledge Advanced provides everything you need to easily share documentation — so you can provide valuable information to colleagues and customers.\n\nBring everything together\n\nDocument product information alongside your strategic plans to provide a comprehensive experience.\n\nDrive adoption\n\nMake documentation easy to find to improve your product usage and reduce customer support tickets.\n\nConsolidate tools\n\nEnd document sprawl and save on costs by eliminating standalone internal wiki and knowledge base tools.\n\nPricing\nAnnual billing\nAdvanced $20\nuser / month\nLooking to add more Essentials users?\n\nBring colleagues into your account, and enable everyone to use and contribute to your intranet. Add individual Baha Knowledge Essentials users to your existing Baha Roadmaps Enterprise or Enterprise+ account. This ensures the broader team can create and collaborate on internal documents in one place.\n\nContact us to learn more \nPricing\nAnnual billing\nEssentials $18\nuser / month\nReady to get started?\n\nTry Baha Knowledge Advanced functionality free for 14 days, or add new Baha Knowledge Essentials users to your account today.\n\nContact us",
+    "headings": [
+      ["H1", "Explore Baha Knowledge Advanced"],
+      ["H2", "Share product information"],
+      ["H4", "Set up a knowledge base in minutes"],
+      ["H4", "Showcase your brand"],
+      ["H4", "Streamline document workflows"],
+      ["H4", "Enable AI-powered search"],
+      ["H4", "Share product updates"],
+      ["H4", "Analyze knowledge base performance"],
+      ["H2", "Scale product knowledge"],
+      ["H4", "Looking to add more Essentials users?"]
+    ],
+    "tables": [],
+    "title": "Baha",
+    "images": [
+      [null, "build-a-knowledge-base.png"],
+      [null, "showcase-your-brand.png"],
+      [null, "manage_how_documents_are_published.png"],
+      [null, "ai-powered-search.png"],
+      [null, "share-product-updates.png"],
+      [null, "analyze-kb-performance.png"],
+      [null, "add-essentials-users.png"]
+    ]
+  },
+  "knowledge/frameworks": {
+    "text": "Add a framework for Fredwin Cycling Product (Demo)\n\nDefine and document the steps in your product development process.\n\nAdd framework",
+    "headings": [["H2", "Add a framework for Fredwin Cycling Product (Demo)"]],
+    "tables": [],
+    "title": "Frameworks for Fredwin Cycling Product (Demo)",
+    "images": [[null, "pdlc-frameworks.svg"]]
+  },
+  "releases/gantt": {
+    "text": "Releases, phases, and features Gantt\nAdd release\nShare\nViews\nSave view\nVisualize records in\nFredwin Cycling Product (Demo)\nRelease name: Any\nRelease settings: Default\n1 \nRELEASE\tPROGRESS\t\n3M\n6M\n1Y\nFit\nCustom\nNov\nDec\nJan\n2027\nFeb\nMar\nApr\nMay\n11\n15\n22\n29\n6\n13\n20\n27\n3\n10\n17\n24\n31\n7\n14\n21\n28\n7\n14\n21\n28\n4\n11\n18\n25\n2\n9\niOS v4.23 Release\n\t\n25%\n\t\n\nReview product strategy\n\t\n0%\n\t\n\nPrioritize customer ideas\n\t\n0%\n\t\n\nAdd engineering requests\n\t\n0%\n\t\n\nDefine included features\n\t\n0%\n\t\n\nDEMO-10\nPush based weather alerts\n\t\n0%\n\t\n\nDEMO-14\nRemind users when to fuel during their rides\n\t\n0%\n\t\n\nDEMO-15\nNotify my network when I win a KOM\n\t\n0%\n\t\n\nDEMO-17\nAllow a user to give another Kudos\n\t\n0%\n\t\n\nDEMO-12\nTrack my friends in real-time\n\t\n0%\n\t\n\nDEMO-16\nTrack required maintenance\n\t\n0%\n\t\n\nDEMO-13\nSave \"Start\" and \"Finish\" and automatically start/stop tracking\n\t\n0%\n\t\n\nDEMO-11\nNavigation for safest routes\n\t\n0%\n\t\n\nReview release with product team\n\t\n-\n\t\n\nDevelopment\n\t\n0%\n\t\n\nLaunch planning\n\t\n0%\n\t\n\nSales and Support training\n\t\n-\n\t\n\n\nGiro d'Italia Web Release\n\t\n0%\n\t\n\n\nAndroid v3.24 Release\n\t\n0%\n\t\nHistory",
+    "headings": [["H1", "Releases, phases, and features Gantt"]],
+    "tables": [
+      [["RELEASE", "PROGRESS", ""]],
+      [
+        ["iOS v4.23 Release", "25%", ""],
+        ["Review product strategy", "0%", ""],
+        ["Prioritize customer ideas", "0%", ""],
+        ["Add engineering requests", "0%", ""],
+        ["Define included features", "0%", ""],
+        ["DEMO-10\nPush based weather alerts", "0%", ""],
+        ["DEMO-14\nRemind users when to fuel during their rides", "0%", ""],
+        ["DEMO-15\nNotify my network when I win a KOM", "0%", ""],
+        ["DEMO-17\nAllow a user to give another Kudos", "0%", ""],
+        ["DEMO-12\nTrack my friends in real-time", "0%", ""],
+        ["DEMO-16\nTrack required maintenance", "0%", ""],
+        [
+          "DEMO-13\nSave \"Start\" and \"Finish\" and automatically start/stop tracking",
+          "0%",
+          ""
+        ],
+        ["DEMO-11\nNavigation for safest routes", "0%", ""],
+        ["Review release with product team", "-", ""],
+        ["Development", "0%", ""],
+        ["Launch planning", "0%", ""],
+        ["Sales and Support training", "-", ""],
+        [""],
+        ["Giro d'Italia Web Release", "0%", ""],
+        [""],
+        ["Android v3.24 Release", "0%", ""]
+      ]
+    ],
+    "title": "Releases, phases, and features Gantt for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "releases/retrospective": {
+    "text": "Retrospective\nShare\nViews\nSave view\nProgress\nNone\nBased on: Records completed\nReview release performance\nUnderstand what the team accomplished vs what was planned. Analyze the impact of scope changes and adjust your plans as needed.\n\nPlan a releaseLearn More",
+    "headings": [
+      ["H1", "Retrospective"],
+      ["H4", "Review release performance"]
+    ],
+    "tables": [],
+    "title": "Retrospective",
+    "images": []
+  },
+  "features/prioritization": {
+    "text": "Unranked\n1 of 1\nMove all records\nFredwin Cycling Product (Demo)1\nDEMO-31\n0\nReplace getting started guide\nUnder consideration\nNew\nFeatures prioritization\nCreate new report\nShare\nViews\nSave view\nVisualize records in\nAny\nFeature status: Any\n1 ",
+    "headings": [
+      ["H2", "Unranked"],
+      ["H1", "Features prioritization"]
+    ],
+    "tables": [],
+    "title": "Features prioritization",
+    "images": []
+  },
+  "features/list": {
+    "text": "List report\nCreate new report\nShare\nViews\nSave view\nVisualize records in\nFredwin Cycling Product (Demo)\nEdit mode\nShowing 1 - 32 of 32 rows\nBulk edit 0 features\nDraft release notes\n\t\nFeature reference #\n\t\nFeature name\n\t\nFeature type\n\t\nFeature status\n\t\n Feature product value score\n\t\nFeature created date\n\t\n\n\tDEMO-23\tReal-time leaderboard\tNew\tShipped\t\tNov 27, 2026\t\n\tDEMO-2\tNew marketplace section\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-24\tSponsor marketplace\tNew\tShipped\t\tNov 27, 2026\t\n\tDEMO-20\tDaily sponsor sweepstakes\tNew\tIn development\t\tNov 27, 2026\t\n\tDEMO-16\tTrack required maintenance\tNew\tIn design\t\tNov 27, 2026\t\n\tDEMO-3\tSponsored accomplishments\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-7\tLanguage options\tNew\tIn development\t\tNov 27, 2026\t\n\tDEMO-12\tTrack my friends in real-time\tNew\tReady to develop\t\tNov 27, 2026\t\n\tDEMO-21\tIntegrate Twitter stream\tNew\tIn development\t\tNov 27, 2026\t\n\tDEMO-28\tTV coverage\tNew\tReady to develop\t\tNov 27, 2026\t\n\tDEMO-6\tLive video feed\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-25\tTour de California history\tNew\tReady to develop\t\tNov 27, 2026\t\n\tDEMO-10\tPush based weather alerts\tNew\tShipped\t\tNov 27, 2026\t\n\tDEMO-5\tStore live interviews\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-17\tAllow a user to give another Kudos\tNew\tIn design\t\tNov 27, 2026\t\n\tDEMO-27\tDrilldown maps with stage details\tNew\tIn design\t\tNov 27, 2026\t\n\tDEMO-11\tNavigation for safest routes\tNew\tReady to develop\t\tNov 27, 2026\t\n\tDEMO-14\tRemind users when to fuel during their rides\tNew\tShipped\t\tNov 27, 2026\t\n\tDEMO-9\tTop level navigation\tNew\tIn design\t\tNov 27, 2026\t\n\tDEMO-22\tSpectator guide download\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-26\tAdd section to showcase the Lifestyle Festival that precedes every stage\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-8\tHighlight tour stages\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-19\tFan photos of the day\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-29\tAthlete profiles\tNew\tReady to develop\t\tNov 27, 2026\t\n\tDEMO-15\tNotify my network when I win a KOM\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-13\tSave \"Start\" and \"Finish\" and automatically start/stop tracking\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-4\tLive dashboard\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-18\tAdd search\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-30\tShare places of interest in Italy\tNew\tWill not implement\t\tNov 27, 2026\t\n\tDEMO-31\tReplace getting started guide\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-32\tSyndicate cycling route data\tNew\tUnder consideration\t\tNov 27, 2026\t\n\tDEMO-33\tHighlight supporting Local Bike Shops (LBS)\tNew\tShipped\t\tNov 27, 2026\t\n\nHistory",
+    "headings": [["H1", "List report"]],
+    "tables": [
+      [
+        [
+          "",
+          "Feature reference #",
+          "Feature name",
+          "Feature type",
+          "Feature status",
+          "Feature product value score",
+          "Feature created date",
+          "Add\n                      \n                        Data column…\n                      \n                        \n                          Calculation column"
+        ],
+        [
+          "",
+          "DEMO-23",
+          "Real-time leaderboard",
+          "New",
+          "Shipped",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-2",
+          "New marketplace section",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-24",
+          "Sponsor marketplace",
+          "New",
+          "Shipped",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-20",
+          "Daily sponsor sweepstakes",
+          "New",
+          "In development",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-16",
+          "Track required maintenance",
+          "New",
+          "In design",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-3",
+          "Sponsored accomplishments",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-7",
+          "Language options",
+          "New",
+          "In development",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-12",
+          "Track my friends in real-time",
+          "New",
+          "Ready to develop",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-21",
+          "Integrate Twitter stream",
+          "New",
+          "In development",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-28",
+          "TV coverage",
+          "New",
+          "Ready to develop",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-6",
+          "Live video feed",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-25",
+          "Tour de California history",
+          "New",
+          "Ready to develop",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-10",
+          "Push based weather alerts",
+          "New",
+          "Shipped",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-5",
+          "Store live interviews",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-17",
+          "Allow a user to give another Kudos",
+          "New",
+          "In design",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-27",
+          "Drilldown maps with stage details",
+          "New",
+          "In design",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-11",
+          "Navigation for safest routes",
+          "New",
+          "Ready to develop",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-14",
+          "Remind users when to fuel during their rides",
+          "New",
+          "Shipped",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-9",
+          "Top level navigation",
+          "New",
+          "In design",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-22",
+          "Spectator guide download",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-26",
+          "Add section to showcase the Lifestyle Festival that precedes every stage",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-8",
+          "Highlight tour stages",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-19",
+          "Fan photos of the day",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-29",
+          "Athlete profiles",
+          "New",
+          "Ready to develop",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-15",
+          "Notify my network when I win a KOM",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-13",
+          "Save \"Start\" and \"Finish\" and automatically start/stop tracking",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-4",
+          "Live dashboard",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-18",
+          "Add search",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-30",
+          "Share places of interest in Italy",
+          "New",
+          "Will not implement",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-31",
+          "Replace getting started guide",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-32",
+          "Syndicate cycling route data",
+          "New",
+          "Under consideration",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "",
+          "DEMO-33",
+          "Highlight supporting Local Bike Shops (LBS)",
+          "New",
+          "Shipped",
+          "",
+          "Nov 27, 2026",
+          ""
+        ],
+        [
+          "//<![CDATA[\n\n    $(function() {\n      window.AhaAnalytics.track(\n        'Feature-6961010814834093551',\n        'Pagination rendered to user',\n        {\n          'controller/action': 'custom_pivots/show'\n        }\n      );\n    });\n\n//]]>"
+        ]
+      ]
+    ],
+    "title": "List report",
+    "images": []
+  },
+  "features/user-story-map": {
+    "text": "Add a user story map for Fredwin Cycling Product (Demo)\n\nDefine your user's journey and plan how you will\nimprove their experience. Learn more.\n\nAdd user story map",
+    "headings": [
+      ["H2", "Add a user story map for Fredwin Cycling Product (Demo)"]
+    ],
+    "tables": [],
+    "title": "User story maps for Fredwin Cycling Product (Demo)",
+    "images": [[null, "user-story-map.svg"]]
+  },
+  "ideas/overview": {
+    "text": "Ideas overview\nAdd idea\nUsed by...\nShare\nViews\nSave dashboard\nAdd panel\nFredwin Cycling Product (Demo)\nIdea categories: Any\nIdea status: Any\nStatus\n38.1%\n23.8%\n14.3%\n14.3%\n9.5%\n8\nFuture consideration\n5\nPlanned\n3\nWill not implement\n3\nShipped\n2\nAlready exists\n0\nNeeds review\nSettings\nIDEAS PORTALS\nWATCHERS\nFredwin Cycling Demo Ideas Portal\n\t\t\nAdd ideas portal\nView all\nActivity\nNEW\nPOPULAR\nSIMILAR\nName\tCategory\tStatus\tCreated\nMotivate me with voice prompts\t\n \n\tWill not implement\tToday\nCompare riding patterns over time\t\n \n\tPlanned\tNov 25, 2026\nEncourage team exercise and weight loss\t\n \n\tPlanned\tNov 25, 2026\nAlert me to overtraining\t\n \n\tFuture consideration\tNov 24, 2026\nConsider my previous or current injuries\t\n \n\tFuture consideration\tNov 22, 2026\nSuggest rides based on my history\t\n \n\tWill not implement\tNov 22, 2026\nTrain with friends using a shared training plan\t\n \n\tFuture consideration\tNov 18, 2026\nShow leaders for segments\t\n \n\tFuture consideration\tNov 18, 2026\nWeather report alerts\t\n \n\tFuture consideration\tNov 12, 2026\nAutomatically update followers during a race via Twitter\t\n \n\tPlanned\tNov 12, 2026\nNotifications when someone is faster\t\n \n\tFuture consideration\tNov 9, 2026\nSend data to my doctors\t\n \n\tShipped\tNov 8, 2026\nReward me for reaching my goals\t\n \n\tShipped\tNov 8, 2026\nTell me what to eat based on a diet I'm following\t\n \n\tFuture consideration\tNov 8, 2026\nFind friends running in the same area\t\n \n\tPlanned\tNov 5, 2026\nSuggest cross training based on performance\t\n \n\tShipped\tNov 5, 2026\nSave \"Start\" and \"Finish\" so automatically starts/stops tracking\t\n \n\tAlready exists\tNov 2, 2026\nRemind me when to fuel during my ride\t\n \n\tWill not implement\tNov 2, 2026\nSponsor competitions\t\n \n\tAlready exists\tNov 2, 2026\nTrack my friends in real-time\t\n \n\tPlanned\tOct 30, 2026\nVolume\n21 ideas over the past 30 days\nNov\nDec\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\n0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\nRecent comments\nToday — November 27, 2026\n6:56pm\nYou created portal comment on idea DEMO-I-16 Suggest rides based on my history\nComment by Rahul Singh\n\nI suggest that we reconsider this for Q3 – cyclists are creatures of habit!\n\nTop themes\nNo themes match the current filters.\n\nAdd themes to group ideas that share a common topic, customer challenge, or opportunity.\nAdd theme\nTop contributors\n Rahul Singh\t11 ideas\n Karen Oglevee [EXAMPLE]\t4 ideas\n Ahmed Bilal [EXAMPLE]\t3 ideas\n Jonathon Kalick [EXAMPLE]\t3 ideas",
+    "headings": [
+      ["H1", "Ideas overview"],
+      ["H3", "21 ideas over the past 30 days"]
+    ],
+    "tables": [
+      [["Fredwin Cycling Demo Ideas Portal", "", ""]],
+      [
+        ["Name", "Category", "Status", "Created"],
+        ["Motivate me with voice prompts", "", "Will not implement", "Today"],
+        ["Compare riding patterns over time", "", "Planned", "Nov 25, 2026"],
+        [
+          "Encourage team exercise and weight loss",
+          "",
+          "Planned",
+          "Nov 25, 2026"
+        ],
+        [
+          "Alert me to overtraining",
+          "",
+          "Future consideration",
+          "Nov 24, 2026"
+        ],
+        [
+          "Consider my previous or current injuries",
+          "",
+          "Future consideration",
+          "Nov 22, 2026"
+        ],
+        [
+          "Suggest rides based on my history",
+          "",
+          "Will not implement",
+          "Nov 22, 2026"
+        ],
+        [
+          "Train with friends using a shared training plan",
+          "",
+          "Future consideration",
+          "Nov 18, 2026"
+        ],
+        [
+          "Show leaders for segments",
+          "",
+          "Future consideration",
+          "Nov 18, 2026"
+        ],
+        ["Weather report alerts", "", "Future consideration", "Nov 12, 2026"],
+        [
+          "Automatically update followers during a race via Twitter",
+          "",
+          "Planned",
+          "Nov 12, 2026"
+        ],
+        [
+          "Notifications when someone is faster",
+          "",
+          "Future consideration",
+          "Nov 9, 2026"
+        ],
+        ["Send data to my doctors", "", "Shipped", "Nov 8, 2026"],
+        ["Reward me for reaching my goals", "", "Shipped", "Nov 8, 2026"],
+        [
+          "Tell me what to eat based on a diet I'm following",
+          "",
+          "Future consideration",
+          "Nov 8, 2026"
+        ],
+        ["Find friends running in the same area", "", "Planned", "Nov 5, 2026"],
+        [
+          "Suggest cross training based on performance",
+          "",
+          "Shipped",
+          "Nov 5, 2026"
+        ],
+        [
+          "Save \"Start\" and \"Finish\" so automatically starts/stops tracking",
+          "",
+          "Already exists",
+          "Nov 2, 2026"
+        ],
+        [
+          "Remind me when to fuel during my ride",
+          "",
+          "Will not implement",
+          "Nov 2, 2026"
+        ],
+        ["Sponsor competitions", "", "Already exists", "Nov 2, 2026"],
+        ["Track my friends in real-time", "", "Planned", "Oct 30, 2026"]
+      ],
+      [
+        ["Rahul Singh", "11 ideas"],
+        ["Karen Oglevee [EXAMPLE]", "4 ideas"],
+        ["Ahmed Bilal [EXAMPLE]", "3 ideas"],
+        ["Jonathon Kalick [EXAMPLE]", "3 ideas"]
+      ]
+    ],
+    "title": "Ideas overview",
+    "images": []
+  },
+  "ideas/board": {
+    "text": "Ideas board\nAdd idea\nCreate new board\nShare\nViews\nSave view\nGroup records by: Workspace\nGroups: Fredwin Cycling Product (Demo)\nIdea status: Future consideration, Needs review, Planned\nIdea merged status: Show all ideas\n1 \nNeeds review\nFuture consideration\nAlready exists\nWill not implement\nFredwin Cycling Product (Demo)\nDEMO-I-1\nExample Idea 1\nFuture consideration\nDEMO-I-8\nTell me what to eat based on a diet I'm following\nFuture consideration\nDEMO-I-11\nNotifications when someone is faster\nFuture consideration\nDEMO-I-13\nWeather report alerts\nFuture consideration\nDEMO-I-14\nShow leaders for segments\nFuture consideration\nDEMO-I-15\nTrain with friends using a shared training plan\nFuture consideration\nDEMO-I-17\nConsider my previous or current injuries\nFuture consideration\nDEMO-I-18\nAlert me to overtraining\nFuture consideration\nAdd idea\nAdd idea\nAdd idea",
+    "headings": [["H1", "Ideas board"]],
+    "tables": [],
+    "title": "Ideas board",
+    "images": []
+  },
+  "ideas/themes": {
+    "text": "Themes\n\nGroup ideas into high-level themes based on common topics, customer challenges, or opportunities. Use the AI assistant to quickly uncover potential themes across your ideas.\nLearn more.\n\nCreate theme Find themes",
+    "headings": [["H2", "Themes"]],
+    "tables": [],
+    "title": "Baha",
+    "images": [[null, "explore-ideas.svg"]]
+  },
+  "ideas/prioritization": {
+    "text": "Unranked\nNo results\nAdjust your search.\nIdeas prioritization\nCreate new report\nShare\nViews\nSave view\nVisualize records in\nAny\nIdea status: Any\nIdea merged status: Show all ideas\n2 \nAdd idea\nUpdate idea rank\nRemove shipped ideas\n1 - 13 of 13\nRank\nIdea\nProduct value\nIdea reference\nIdea status\nWorkspace name\nIdea votes\nIdea created date\nShow leaders for segments\n-19\nDEMO-I-14\nFuture consideration\nFredwin Cycling Product (Demo)\n12\nNov 18, 2026\nExample Idea 1\n0\nDEMO-I-1\nFuture consideration\nFredwin Cycling Product (Demo)\n4\nOct 30, 2026\nFind friends running in the same area\n59\nDEMO-I-7\nPlanned\nFredwin Cycling Product (Demo)\n11\nNov 5, 2026\nEncourage team exercise and weight loss\n-24\nDEMO-I-19\nPlanned\nFredwin Cycling Product (Demo)\n3\nNov 25, 2026\nTrack my friends in real-time\n-50\nDEMO-I-2\nPlanned\nFredwin Cycling Product (Demo)\n0\nOct 30, 2026\nTell me what to eat based on a diet I'm following\n17\nDEMO-I-8\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 8, 2026\nNotifications when someone is faster\n-21\nDEMO-I-11\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 9, 2026\nAutomatically update followers during a race via Twitter\n-35\nDEMO-I-12\nPlanned\nFredwin Cycling Product (Demo)\n0\nNov 12, 2026\nWeather report alerts\n12\nDEMO-I-13\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 12, 2026\nTrain with friends using a shared training plan\n29\nDEMO-I-15\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 18, 2026\nConsider my previous or current injuries\n66\nDEMO-I-17\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 22, 2026\nAlert me to overtraining\n47\nDEMO-I-18\nFuture consideration\nFredwin Cycling Product (Demo)\n0\nNov 24, 2026\nCompare riding patterns over time\n-5\nDEMO-I-20\nPlanned\nFredwin Cycling Product (Demo)\n0\nNov 25, 2026",
+    "headings": [
+      ["H2", "Unranked"],
+      ["H2", "No results"],
+      ["H1", "Ideas prioritization"]
+    ],
+    "tables": [],
+    "title": "Ideas prioritization",
+    "images": []
+  },
+  "ideas/list": {
+    "text": "List report\nCreate new report\nShare\nViews\nSave view\nVisualize records in\nFredwin Cycling Product (Demo)\nEdit mode\nShowing 1 - 21 of 21 rows\nBulk edit 0 ideas\n\t\n Idea reference\n\t\nIdea name\n\t\nIdea categories\n\t\nIdea status\n\t\nWorkspace name\n\t\nIdea product value score\n\t\nIdea created date\n\t\nIdea votes\n\t\n\n\tDEMO-I-21\tMotivate me with voice prompts\t\n \n\tWill not implement\tFredwin Cycling Product (Demo)\t\tNov 27, 2026\t10\t\n\tDEMO-I-20\tCompare riding patterns over time\t\n \n\tPlanned\tFredwin Cycling Product (Demo)\t\tNov 25, 2026\t0\t\n\tDEMO-I-19\tEncourage team exercise and weight loss\t\n \n\tPlanned\tFredwin Cycling Product (Demo)\t\tNov 25, 2026\t3\t\n\tDEMO-I-18\tAlert me to overtraining\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 24, 2026\t0\t\n\tDEMO-I-17\tConsider my previous or current injuries\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 22, 2026\t0\t\n\tDEMO-I-16\tSuggest rides based on my history\t\n \n\tWill not implement\tFredwin Cycling Product (Demo)\t\tNov 22, 2026\t17\t\n\tDEMO-I-15\tTrain with friends using a shared training plan\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 18, 2026\t0\t\n\tDEMO-I-14\tShow leaders for segments\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 18, 2026\t12\t\n\tDEMO-I-13\tWeather report alerts\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 12, 2026\t0\t\n\tDEMO-I-12\tAutomatically update followers during a race via Twitter\t\n \n\tPlanned\tFredwin Cycling Product (Demo)\t\tNov 12, 2026\t0\t\n\tDEMO-I-11\tNotifications when someone is faster\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 9, 2026\t0\t\n\tDEMO-I-10\tSend data to my doctors\t\n \n\tShipped\tFredwin Cycling Product (Demo)\t\tNov 8, 2026\t0\t\n\tDEMO-I-9\tReward me for reaching my goals\t\n \n\tShipped\tFredwin Cycling Product (Demo)\t\tNov 8, 2026\t0\t\n\tDEMO-I-8\tTell me what to eat based on a diet I'm following\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tNov 8, 2026\t0\t\n\tDEMO-I-7\tFind friends running in the same area\t\n \n\tPlanned\tFredwin Cycling Product (Demo)\t\tNov 5, 2026\t11\t\n\tDEMO-I-6\tSuggest cross training based on performance\t\n \n\tShipped\tFredwin Cycling Product (Demo)\t\tNov 5, 2026\t13\t\n\tDEMO-I-5\tSave \"Start\" and \"Finish\" so automatically starts/stops tracking\t\n \n\tAlready exists\tFredwin Cycling Product (Demo)\t\tNov 2, 2026\t21\t\n\tDEMO-I-4\tRemind me when to fuel during my ride\t\n \n\tWill not implement\tFredwin Cycling Product (Demo)\t\tNov 2, 2026\t20\t\n\tDEMO-I-3\tSponsor competitions\t\n \n\tAlready exists\tFredwin Cycling Product (Demo)\t\tNov 2, 2026\t21\t\n\tDEMO-I-2\tTrack my friends in real-time\t\n \n\tPlanned\tFredwin Cycling Product (Demo)\t\tOct 30, 2026\t0\t\n\tDEMO-I-1\tExample Idea 1\t\n \n\tFuture consideration\tFredwin Cycling Product (Demo)\t\tOct 30, 2026\t4\t\n\nHistory",
+    "headings": [["H1", "List report"]],
+    "tables": [
+      [
+        [
+          "",
+          "Idea reference",
+          "Idea name",
+          "Idea categories",
+          "Idea status",
+          "Workspace name",
+          "Idea product value score",
+          "Idea created date",
+          "Idea votes",
+          "Add\n                      \n                        Data column…\n                      \n                        \n                          Calculation column"
+        ],
+        [
+          "",
+          "DEMO-I-21",
+          "Motivate me with voice prompts",
+          "",
+          "Will not implement",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 27, 2026",
+          "10",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-20",
+          "Compare riding patterns over time",
+          "",
+          "Planned",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 25, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-19",
+          "Encourage team exercise and weight loss",
+          "",
+          "Planned",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 25, 2026",
+          "3",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-18",
+          "Alert me to overtraining",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 24, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-17",
+          "Consider my previous or current injuries",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 22, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-16",
+          "Suggest rides based on my history",
+          "",
+          "Will not implement",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 22, 2026",
+          "17",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-15",
+          "Train with friends using a shared training plan",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 18, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-14",
+          "Show leaders for segments",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 18, 2026",
+          "12",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-13",
+          "Weather report alerts",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 12, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-12",
+          "Automatically update followers during a race via Twitter",
+          "",
+          "Planned",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 12, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-11",
+          "Notifications when someone is faster",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 9, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-10",
+          "Send data to my doctors",
+          "",
+          "Shipped",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 8, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-9",
+          "Reward me for reaching my goals",
+          "",
+          "Shipped",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 8, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-8",
+          "Tell me what to eat based on a diet I'm following",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 8, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-7",
+          "Find friends running in the same area",
+          "",
+          "Planned",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 5, 2026",
+          "11",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-6",
+          "Suggest cross training based on performance",
+          "",
+          "Shipped",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 5, 2026",
+          "13",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-5",
+          "Save \"Start\" and \"Finish\" so automatically starts/stops tracking",
+          "",
+          "Already exists",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 2, 2026",
+          "21",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-4",
+          "Remind me when to fuel during my ride",
+          "",
+          "Will not implement",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 2, 2026",
+          "20",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-3",
+          "Sponsor competitions",
+          "",
+          "Already exists",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Nov 2, 2026",
+          "21",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-2",
+          "Track my friends in real-time",
+          "",
+          "Planned",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Oct 30, 2026",
+          "0",
+          ""
+        ],
+        [
+          "",
+          "DEMO-I-1",
+          "Example Idea 1",
+          "",
+          "Future consideration",
+          "Fredwin Cycling Product (Demo)",
+          "",
+          "Oct 30, 2026",
+          "4",
+          ""
+        ],
+        [
+          "//<![CDATA[\n\n    $(function() {\n      window.AhaAnalytics.track(\n        'Feature-6961010814834093551',\n        'Pagination rendered to user',\n        {\n          'controller/action': 'custom_pivots/show'\n        }\n      );\n    });\n\n//]]>"
+        ]
+      ]
+    ],
+    "title": "List report",
+    "images": []
+  },
+  "ideas/chart": {
+    "text": "Fredwin Cycling Product (Demo) idea priorities chart\nShare\nViews\nSave view\nFredwin Cycling Product (Demo)\nIdea status: Any\n\nDrag an idea and place it on the chart\n\nDEMO-I-1\nExample Idea 1\nFuture consideration\nHIGH\nIMPACT\nLOW\n\t\nBIG BETS\n\t\nEASY WINS\n\n\nLOSERS\n\t\nMAYBES\n\n \t\nHIGH\nEFFORT\nLOW",
+    "headings": [
+      ["H1", "Fredwin Cycling Product (Demo) idea priorities chart"]
+    ],
+    "tables": [
+      [
+        ["HIGH\nIMPACT\nLOW", "BIG BETS", "EASY WINS", ""],
+        ["LOSERS", "MAYBES"],
+        ["", "HIGH\nEFFORT\nLOW"]
+      ]
+    ],
+    "title": "Idea prioritization",
+    "images": []
+  },
+  "ideas/people": {
+    "text": "Explore Baha Ideas Advanced\n\nTry out advanced feedback capabilities — like Salesforce integration, dynamic forms, AI idea exploration, and more\n\nTry free for 14 days \nRequest a demo\nConsolidate feedback in one place\n\nCollect ideas from more channels and use AI-powered analysis to surface insights\n\nElevate your ideas portal\n\nStreamline how you capture feedback. Build dynamic idea forms, use a custom domain, and support multiple languages. Publish custom portal pages to proactively share your roadmap and product announcements.\n\nConnect your CRM\n\nIntegrate with Salesforce and Zendesk to ensure ideas from other systems are never lost. Pull in account and opportunity data from Salesforce to contextualize feedback and assess business value.\n\nIntegrate with Jira\n\nSend small ideas directly to Jira without promoting them to features first — so engineering can jump on quick fixes. Idea statuses sync as development advances, helping you report on progress as it happens.\n\nUncover insights with AI\n\nExplore feedback themes and detect duplicate ideas with Baha, our AI assistant. Run AI analysis on ideas related to a feature to instantly surface top use cases, relevant customer quotes, and revenue potential.\n\nScale your feedback process\n\nAutomate routine tasks like assigning ideas, tracking popular requests, and updating scorecards. Set up feedback collector webhooks to instantly detect feature requests from any external source and log them as ideas.\n\nAnalyze by segment\n\nReview feedback across groups of similar customers. Define segments based on attributes — such as company size, location, and industry. Then, generate reports and charts to quickly get the insights you need.\n\nGroup by organization\n\nAutomatically group user-submitted ideas, votes, and proxy votes by company. Capture CRM-like data about each organization and connect customers to features on your roadmap to track their priorities.\n\nManage contact details\n\nEnrich your understanding of who is sending feedback and why. View all the feedback from a specific person in a single view and capture details about who they are — such as their job title, team, and use case.\n\nPrioritize by revenue\n\nUse the Salesforce opportunity report to instantly identify ideas that will have the biggest impact. See the total potential value for each stage and gain detailed insights about top opportunities — so you can prioritize with confidence.\n\nRun feedback polls\n\nLaunch multiple choice, star rating, number scale, or CSAT polls — in your ideas portal, app, or via email. Ask questions and quickly gather input from customers to bring quantitative data into your decision-making.\n\nCollect in-app feedback\n\nGather input while customers actively use your application and add feedback widgets anywhere. This way, people can submit ideas and respond to polls — without leaving your product and breaking their flow.\n\nIncrease customer insights\n\nBaha Ideas Advanced provides everything you need to be a customer expert — so you can bring valuable insights directly into your roadmapping process\n\nConsolidate product feedback\n\nUse integrations and AI to automatically capture feedback in CRMs, sales tools, and other systems.\n\nEngage your community\n\nGet a holistic view of what customers are asking for so you can make better prioritization decisions.\n\nSurface new insights\n\nIdentify feedback themes with AI and assess the business value and customer impact of each idea.\n\nPricing\nAnnual billing\nAdvanced $20\nuser / month\nReady to get started?\n\nEnable Baha Ideas Advanced functionality in your existing account today.\n\nTry free for 14 days",
+    "headings": [
+      ["H1", "Explore Baha Ideas Advanced"],
+      ["H2", "Consolidate feedback in one place"],
+      ["H4", "Elevate your ideas portal"],
+      ["H4", "Connect your CRM"],
+      ["H4", "Integrate with Jira"],
+      ["H4", "Uncover insights with AI"],
+      ["H4", "Scale your feedback process"],
+      ["H4", "Analyze by segment"],
+      ["H4", "Group by organization"],
+      ["H4", "Manage contact details"],
+      ["H4", "Prioritize by revenue"],
+      ["H4", "Run feedback polls"],
+      ["H4", "Collect in-app feedback"],
+      ["H2", "Increase customer insights"]
+    ],
+    "tables": [],
+    "title": "Baha",
+    "images": [
+      [null, "portal_enhancements.png"],
+      [null, "crm_integrations.png"],
+      [null, "jira_integration.png"],
+      [null, "explore_ideas.png"],
+      [null, "scale_feedback.png"],
+      [null, "segments.png"],
+      [null, "organizations.png"],
+      [null, "contacts.png"],
+      [null, "salesforce.png"],
+      [null, "polls.png"],
+      [null, "in_app_feedback.png"],
+      [null, "ideas.png"]
+    ]
+  },
+  "ideas/interviews": {
+    "text": "Accelerate product discovery\n\nConduct customer research studies to uncover key product insights and link them directly to your roadmap\n\nTry free for 14 days \nRequest a demo\nThe new way to manage customer interviews\n\nConnect Baha Discovery to Baha Roadmaps — so you can use customer evidence to guide what to build next\n\nCreate a research center\n\nStandardize your approach to product discovery, whether you are exploring new initiatives or validating features. Define goals and assumptions to clarify what you want to learn. Centralize research — including customer interviews, surveys, sales calls, and product usage data — so everything is easily accessible in one place.\n\nTalk to the right people\n\nEstablish a participant database to quickly identify which end users to speak with and track previous conversations. Add unlimited contacts — syncing your ideas portal or Salesforce. Organize contacts by company, group them with labels, and filter by specific ideas or polls to engage the right customers based on their interests.\n\nStreamline interview scheduling\n\nSet up a customer scheduling page and sync your Microsoft Outlook or Google Calendar. Participants can then select a convenient time for an individual interview or focus group. Send personalized emails using custom macros and swiftly respond to customers from the messaging center.\n\nGain valuable product insights\n\nMake the most of each interview. Craft a script to ask insightful questions. Use your meeting service of choice — like Zoom, Microsoft Teams, or Google Meet — to upload the recording and transcript after the interview. You can also add previously recorded audio or video files for Baha, the AI assistant, to transcribe.\n\nHighlight learnings with AI\n\nQuickly distill key takeaways from each interview. Use Baha to summarize the entire conversation in seconds. Spotlight learnings, quotes, and responses to interview questions. And share video clips of key moments so your colleagues can benefit from the learnings.\n\nGenerate insight reports\n\nUse built-in templates to quickly create study and interview reports using a consistent format. Publish everything on a secure webpage to make your findings available to the team. View all your research activity on an interactive dashboard to get a snapshot of how things are going.\n\nGo from insight to action\n\nBring customer insights into the strategic planning process. Connect key findings from Baha Discovery directly to initiatives, releases, epics, and features in Baha Roadmaps. This ensures your plans are customer-driven and validates the strategic directions you recommend to the team.\n\nKnow what to build\n\nGet everything you need to manage customer research and make informed product decisions\n\nCentralize research\n\nDefine studies, schedule interviews, store files, and analyze feedback in a central hub.\n\nGain valuable insights\n\nIdentify the top takeaways from customer interviews and share your learnings with the broader team.\n\nDrive better decisions\n\nLink insights to Baha Roadmaps records to show how discovery directly informs your strategic plans.\n\nPricing\nAnnual billing\nAdvanced $40\nuser / month\nEverything you need to conduct research studies:\nCreate unlimited studies\nConduct unlimited interviews\nBuild a participant database\nAdd contacts from Salesforce\nTranscribe video and audio files\nConnect with Zoom\nIntegrate with Microsoft Teams\nAutomate scheduling\nLink your Google or Microsoft Calendar\nAdd sales call data from Gong\nAnalyze feedback with AI\nHighlight key quotes and learnings\nLink insights to Baha records\nGenerate insight reports\nShare video clips with the team\nAdd Baha Discovery Advanced to any annual Baha Roadmaps plan for $40 per user per month or to any monthly plan for $45 per user per month. If you are on an Baha Roadmaps Enterprise or Enterprise+ plan, you can also add individual Baha Discovery Advanced users to any annual plan for $59/user/month or to any monthly plan for $74/user/month. (Minimum 3 users).\nReady to get started?\n\nAdd Baha Discovery to your account or try Baha Discovery Advanced functionality free for 14 days today\n\nContact us",
+    "headings": [
+      ["H1", "Accelerate product discovery"],
+      ["H2", "The new way to manage customer interviews"],
+      ["H4", "Create a research center"],
+      ["H4", "Talk to the right people"],
+      ["H4", "Streamline interview scheduling"],
+      ["H4", "Gain valuable product insights"],
+      ["H4", "Highlight learnings with AI"],
+      ["H4", "Generate insight reports"],
+      ["H4", "Go from insight to action"],
+      ["H2", "Know what to build"],
+      ["H4", "Everything you need to conduct research studies:"]
+    ],
+    "tables": [],
+    "title": "Baha",
+    "images": [
+      [null, "research-center.png"],
+      [null, "participants.png"],
+      [null, "scheduling.png"],
+      [null, "multiple-interviews.png"],
+      [null, "ai-analysis.png"],
+      [null, "study-insight-report.png"],
+      [null, "link-to-initiative.png"]
+    ]
+  },
+  "roadmaps/overview": {
+    "text": "Overview\nAdd\nSaved reports\nExample reports\nCreated by: Any\nAny\nShared externally: Any\nScheduled: Any\nTemplates: Any\nReport type: Any\nAccess: My reports\nImproved Baha presentations are here. Everything you love — plus new capabilities like an AI assistant for building slides, slide-level comments, and speaker notes. Learn more about our plan for replacing existing presentations\nHome\nRecents\nFavorites\nShared with me\nAll\nReports\nDashboards\nPresentations\nFOLDERS",
+    "headings": [["H1", "Overview"]],
+    "tables": [],
+    "title": "Overview",
+    "images": []
+  },
+  "roadmaps/dashboards": {
+    "text": "Dashboards\nCreate new dashboard\nSaved reports\nExample reports\nCreated by: Any\nAny\nShared externally: Any\nScheduled: Any\nReport type: Any\nImproved Baha presentations are here. Everything you love — plus new capabilities like an AI assistant for building slides, slide-level comments, and speaker notes. Learn more about our plan for replacing existing presentations\nHome\nRecents\nFavorites\nShared with me\nAll\nReports\nDashboards\nPresentations\nFOLDERS\nNo dashboards created\n\nYou have not created any dashboards yet.\nClick Create new dashboard to get started.\n\nCreate new dashboard",
+    "headings": [["H1", "Dashboards"]],
+    "tables": [],
+    "title": "Overview",
+    "images": []
+  },
+  "roadmaps/presentations": {
+    "text": "Presentations\nCreate new presentation\nSaved reports\nExample reports\nCreated by: Any\nAccess: My presentations\nTheme: Any\nImproved Baha presentations are here. Everything you love — plus new capabilities like an AI assistant for building slides, slide-level comments, and speaker notes. Learn more about our plan for replacing existing presentations\nHome\nRecents\nFavorites\nShared with me\nAll\nReports\nDashboards\nPresentations\nFOLDERS\nBuild and share roadmap presentations\nBaha presentations are the best way to share your roadmaps, reports, and other information from Baha with your audience. The information shared in your presentations is directly connected to data in your account, so your presentations are always up to date — even when plans change.\nCreate slides containing Baha views as well as text, shapes, and images.\nControl how frequently the views on your slides are updated. For each view, choose whether you want a live view, refresh on update, or a snapshot in time.\nDeliver presentations in full-screen presentation mode or share them with others via secure webpage or PDF.\nYou can create as many presentations as you need for different audiences, and each can be tailored to show only what is important to them.\n\n\n\t\tName\tCreated by\tReport type\tTheme\tDate modified\tPublic title\tPublished as PDF\tPublished as PowerPoint\tPublished as webpage\t\n\t\n\t\nOpen Web: Annual roadmap priorities\n\tRahul Singh\tPresentation\tDefault\t20 minutes ago\tOpen Web: Annual roadmap priorities\t\t\t\t\n\n\t\n\t\nFredwin Cycling: Quarterly Product Review\n\tRahul Singh\tPresentation\tDefault\t23 minutes ago\tFredwin Cycling: Quarterly Product Review\t\t\t\t",
+    "headings": [
+      ["H1", "Presentations"],
+      ["H4", "Build and share roadmap presentations"]
+    ],
+    "tables": [
+      [
+        [
+          "",
+          "",
+          "Name",
+          "Created by",
+          "Report type",
+          "Theme",
+          "Date modified",
+          "Public title",
+          "Published as PDF",
+          "Published as PowerPoint",
+          "Published as webpage",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Open Web: Annual roadmap priorities",
+          "Rahul Singh",
+          "Presentation",
+          "Default",
+          "20 minutes ago",
+          "Open Web: Annual roadmap priorities",
+          "",
+          "",
+          "",
+          "ActionsView presentationView detailsCopy internal linkDuplicate presentationDelete presentationWarningCancelYes"
+        ],
+        [
+          "",
+          "",
+          "Fredwin Cycling: Quarterly Product Review",
+          "Rahul Singh",
+          "Presentation",
+          "Default",
+          "23 minutes ago",
+          "Fredwin Cycling: Quarterly Product Review",
+          "",
+          "",
+          "",
+          "ActionsView presentationView detailsCopy internal linkDuplicate presentationDelete presentationWarningCancelYes"
+        ]
+      ]
+    ],
+    "title": "Overview",
+    "images": []
+  },
+  "roadmaps/starter": {
+    "text": "Starter roadmap\nShare\nViews\nSave view\nReleases\nFeatures\n3M\n6M\n1Y\nFit\nCustom\nNov\nDec\n2027 Jan\nFeb\nMar\nApr\nMay\n8\n15\n22\n29\n6\n13\n20\n27\n3\n10\n17\n24\n31\n7\n14\n21\n28\n7\n14\n21\n28\n4\n11\n18\n25\n2\nFredwin Cycling Product (Demo)\niOS v4.23 Release\nNavigation for safest routes\nTrack my friends in real-time\nAdd workspace\nCreate new\nUse existing\nGoal\nInitiative\nRelease\nRelease phase\nRelease milestone\nFeature\n Collapse",
+    "headings": [["H1", "Starter roadmap"]],
+    "tables": [],
+    "title": "Starter roadmap for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "roadmaps/features": {
+    "text": "Features roadmap\nAdd feature\nShare\nViews\nSave view\nVisualize records in\niOS v4.23 ReleaseGiro d'Italia Web ReleaseAndroid v3.24 Release\nFredwin Cycling Product (Demo)\niOS v4.23 Release\nDec 21, 2026\n\nGoals\n\n#1 in social fitness cycling software\nMost used mobile apps\n\nInitiatives\n\nMobile Fredwin Cycling Tracker App upgrades\n\nFeatures\n\nUnder consideration\nDEMO-15\nNotify my network when I win a KOM\nDEMO-13\nSave \"Start\" and \"Finish\" and automatically start/stop tracking\nIn design\nDEMO-16\nTrack required maintenance\nDEMO-17\nAllow a user to give another Kudos\nReady to develop\nDEMO-12\nTrack my friends in real-time\nDEMO-11\nNavigation for safest routes\nShipped\nDEMO-10\nPush based weather alerts\nDEMO-14\nRemind users when to fuel during their rides\nFredwin Cycling Product (Demo)\nGiro d'Italia Web Release\nMar 1, 2027\n\nGoals\n\nTriple revenue YoY\nInternational expansion\n\nInitiatives\n\nLocalize into global markets\n\nFeatures\n\nUnder consideration\nDEMO-6\nLive video feed\nDEMO-5\nStore live interviews\nDEMO-8\nHighlight tour stages\nDEMO-4\nLive dashboard\nIn design\nDEMO-9\nTop level navigation\nIn development\nDEMO-7\nLanguage options\nFredwin Cycling Product (Demo)\nAndroid v3.24 Release\nMay 10, 2027\n\nGoals\n\n#1 in social fitness cycling software\nMost used mobile apps\nTop rated social fitness cycling apps\n\nInitiatives\n\nMobile Fredwin Cycling Tracker App upgrades\nPartner self-serve sponsorship portal and API\n\nFeatures\n\nUnder consideration\nDEMO-2\nNew marketplace section\nDEMO-3\nSponsored accomplishments\nHistory",
+    "headings": [
+      ["H1", "Features roadmap"],
+      ["H4", "iOS v4.23 Release"],
+      ["H4", "Giro d'Italia Web Release"],
+      ["H4", "Android v3.24 Release"]
+    ],
+    "tables": [],
+    "title": "Roadmap for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "roadmaps/now-next-later": {
+    "text": "Now, Next, Later Roadmap\nCreate new roadmap\nShare\nViews\nSave view\nEdit data\nGroup records by:\nNone\nFredwin Cycling Product (Demo)\nFeature status: In design, In development, Ready to develop, Under consideration\n\t\n\t\n\n\nDaily sponsor sweepstakes\nTrack required maintenance\nTrack my friends in real-time\nIntegrate Twitter stream\nTV coverage\nTour de California history\nAllow a user to give another Kudos\nDrilldown maps with stage details\nNavigation for safest routes\nSpectator guide download\nAdd section to showcase the Lifestyle Festival that precedes every stage\nAthlete profiles\nFan photos of the day\nNotify my network when I win a KOM\nSave \"Start\" and \"Finish\" and automatically start/stop tracking\nAdd search\n\t\nLanguage options\nLive video feed\nStore live interviews\nTop level navigation\nHighlight tour stages\nLive dashboard\n\t\nNew marketplace section\nSponsored accomplishments",
+    "headings": [
+      ["H1", "Now, Next, Later Roadmap"],
+      [
+        "H2",
+        "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit column"
+      ],
+      [
+        "H2",
+        "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit column"
+      ],
+      [
+        "H2",
+        "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit column"
+      ]
+    ],
+    "tables": [
+      [
+        [
+          "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit columnFY26 Q4",
+          "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit columnFY27 Q1",
+          "Sort records byAlphabeticallyCreated dateProduct value scoreSelected date: Release dateEdit columnFY27 Q2 and onward"
+        ],
+        [
+          "Daily sponsor sweepstakes\nTrack required maintenance\nTrack my friends in real-time\nIntegrate Twitter stream\nTV coverage\nTour de California history\nAllow a user to give another Kudos\nDrilldown maps with stage details\nNavigation for safest routes\nSpect",
+          "Language options\nLive video feed\nStore live interviews\nTop level navigation\nHighlight tour stages\nLive dashboard",
+          "New marketplace section\nSponsored accomplishments"
+        ]
+      ]
+    ],
+    "title": "Now, Next, Later Roadmap for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "roadmaps/strategy": {
+    "text": "Strategic roadmap\nAdd initiative\nShare\nViews\nSave view\nVisualize records in\nFredwin Cycling Product (Demo)\nInitiative name: Any\nInitiative archived: Active\n1 \nINITIATIVE\t\t\n3M\n6M\n1Y\nFit\nCustom\nNov\nDec\nJan\n2027\nFeb\nMar\nApr\nMay\n20\n26\n2\n9\n16\n23\n30\n7\n14\n21\n28\n4\n11\n18\n25\n1\n8\n15\n22\n1\n8\n15\n22\n29\n5\n12\n19\n26\n3\n10\n17\n24\n31\n7\nReleases names\nEnhance Tour de California coverage\n\t\t\n\nDEMO-33\nHighlight supporting Local Bike Shops (LBS)\n\t\t\n\nDEMO-23\nReal-time leaderboard\n\t\t\n\nDEMO-24\nSponsor marketplace\n\t\t\n\nDEMO-20\nDaily sponsor sweepstakes\n\t\t\n\nDEMO-25\nTour de California history\n\t\t\n\nDEMO-19\nFan photos of the day\n\t\t\n\nDEMO-28\nTV coverage\n\t\t\n\nDEMO-22\nSpectator guide download\n\t\t\n\nDEMO-21\nIntegrate Twitter stream\n\t\t\n\nDEMO-26\nAdd section to showcase the Lifestyle Festival that precedes every stage\n\t\t\n\nDEMO-27\nDrilldown maps with stage details\n\t\t\n\nDEMO-29\nAthlete profiles\n\t\t\n\nDEMO-18\nAdd search\n\t\t\n\n\nMobile Fredwin Cycling Tracker App upgrades\n\t\t\n\n\nLocalize into global markets\n\t\t\n\n\nPartner self-serve sponsorship portal and API\n\t\t\n\n\nSupport Galileo GPS system\n\t\t\nDrag to create dependency\nHistory",
+    "headings": [["H1", "Strategic roadmap"]],
+    "tables": [
+      [["INITIATIVE", "", ""]],
+      [
+        ["Enhance Tour de California coverage", "", ""],
+        ["DEMO-33\nHighlight supporting Local Bike Shops (LBS)", "", ""],
+        ["DEMO-23\nReal-time leaderboard", "", ""],
+        ["DEMO-24\nSponsor marketplace", "", ""],
+        ["DEMO-20\nDaily sponsor sweepstakes", "", ""],
+        ["DEMO-25\nTour de California history", "", ""],
+        ["DEMO-19\nFan photos of the day", "", ""],
+        ["DEMO-28\nTV coverage", "", ""],
+        ["DEMO-22\nSpectator guide download", "", ""],
+        ["DEMO-21\nIntegrate Twitter stream", "", ""],
+        [
+          "DEMO-26\nAdd section to showcase the Lifestyle Festival that precedes every stage",
+          "",
+          ""
+        ],
+        ["DEMO-27\nDrilldown maps with stage details", "", ""],
+        ["DEMO-29\nAthlete profiles", "", ""],
+        ["DEMO-18\nAdd search", "", ""],
+        [""],
+        ["Mobile Fredwin Cycling Tracker App upgrades", "", ""],
+        [""],
+        ["Localize into global markets", "", ""],
+        [""],
+        ["Partner self-serve sponsorship portal and API", "", ""],
+        [""],
+        ["Support Galileo GPS system", "", ""]
+      ]
+    ],
+    "title": "Strategic roadmap for Fredwin Cycling Product (Demo)",
+    "images": []
+  },
+  "roadmaps/portfolio": {
+    "text": "Portfolio roadmap\nShare\nViews\nSave view\nFredwin Cycling Product (Demo)\n Refresh roadmap    Refresh the roadmap to see the most recent changes\n3M\n6M\n1Y\nFit\nCustom\nFY26\nFY27\nFY28\nFY29\nFY30\nFY31\nFY32\nFY33\nFY34\nFY35\nFY36\nFY37\nFY38\nFY39\nFY40\nFY41\nFY42\nFY43\nFY44\nFY45\nFY46\nFY26Q4\nFY27Q1\nFY27Q2\nFY27Q3\nFY27Q4\nFY28Q1\nFY28Q2\nFY28Q3\nFY28Q4\nFY29Q1\nFY29Q2\nFY29Q3\nFY29Q4\nFY30Q1\nFY30Q2\nFY30Q3\nFY30Q4\nFY31Q1\nFY31Q2\nFY31Q3\nFY31Q4\nFY32Q1\nFY32Q2\nFY32Q3\nFY32Q4\nFY33Q1\nFY33Q2\nFY33Q3\nFY33Q4\nFY34Q1\nFY34Q2\nFY34Q3\nFY34Q4\nFY35Q1\nFY35Q2\nFY35Q3\nFY35Q4\nFY36Q1\nFY36Q2\nFY36Q3\nFY36Q4\nFY37Q1\nFY37Q2\nFY37Q3\nFY37Q4\nFY38Q1\nFY38Q2\nFY38Q3\nFY38Q4\nFY39Q1\nFY39Q2\nFY39Q3\nFY39Q4\nFY40Q1\nFY40Q2\nFY40Q3\nFY40Q4\nFY41Q1\nFY41Q2\nFY41Q3\nFY41Q4\nFY42Q1\nFY42Q2\nFY42Q3\nFY42Q4\nFY43Q1\nFY43Q2\nFY43Q3\nFY43Q4\nFY44Q1\nFY44Q2\nFY44Q3\nFY44Q4\nFY45Q1\nFY45Q2\nFY45Q3\nFY45Q4\nFY46Q1\nFY46Q2\nFY46Q3\nFY46Q4\nFREDWIN CYCLING PRODUCT (DEMO)\nEnhance Tour de California coverage\nLocalize into global markets\nMobile Fredwin Cycling Tracker App upgrades\nPartner self-serve sponsorship portal and API\nReleases \n Tour de CA Web Release\nGiro d'Italia Web Release\niOS v4.23 Release\nAndroid v3.24 Release\nAndroid v3.24 Release\nHistory",
+    "headings": [["H1", "Portfolio roadmap"]],
+    "tables": [],
+    "title": "Dashboard",
+    "images": []
+  },
+  "roadmaps/custom": {
+    "text": "Custom roadmap\nCreate new roadmap\nShare\nViews\nSave view\nVisualize records in\nEdit data\nFredwin Cycling Product (Demo)\n\n\nConfigure a custom roadmap\nClick the Configure custom roadmap button to get started.\n\nConfigure custom roadmap\nSettings & History\nConfigure\nHistory",
+    "headings": [
+      ["H1", "Custom roadmap"],
+      ["H4", "Configure a custom roadmap"]
+    ],
+    "tables": [],
+    "title": "Custom roadmap",
+    "images": [[null, "custom.svg"]]
+  },
+  "roadmaps/pivot": {
+    "text": "Pivot report\nCreate new report\nShare\nViews\nSave view\nVisualize records in\nFredwin Cycling Product (Demo)\nShowing\nall rows\n\n\nConfigure a pivot table\nClick the Configure pivot table button to get started.\n\nConfigure pivot table\nHistory",
+    "headings": [
+      ["H1", "Pivot report"],
+      ["H4", "Configure a pivot table"]
+    ],
+    "tables": [],
+    "title": "Pivot report",
+    "images": [[null, "pivot.svg"]]
+  },
+  "roadmaps/chart": {
+    "text": "Chart report\nCreate new chart\nShare\nViews\nSave view\nVisualize records in\nEdit data\n\n\nConfigure a chart\nClick the Configure chart button to get started.\n\nConfigure chart",
+    "headings": [
+      ["H1", "Chart report"],
+      ["H4", "Configure a chart"]
+    ],
+    "tables": [],
+    "title": "Chart report",
+    "images": [[null, "chart.svg"]]
+  },
+  "roadmaps/value": {
+    "text": "Product value report\nShare\nViews\nSave view\nWorkspaces: Fredwin Cycling Product (Demo)\nInitiatives: Enhance Tour de California coverage, Localize into global markets, Mobile Fredwin Cycling Tracker App upgrades, Partner self-serve sponsorship portal and API, Support Galileo GPS system\nReleases: Android v3.24 Release, Giro d'Italia Web Release, iOS v4.23 Release\nTime frame: This month\nValue by delivery phase\nCaptured\n 41↓182%\nAdded to roadmap\n 0\nWork started\n 0\nDelivered\n 0\nValue delivered\nBy initiative\nNo data available\nNo records match the selected filters. Try adjusting the time period and filters to see more results.\n\n\nBy release\nNo data available\nNo records match the selected filters. Try adjusting the time period and filters to see more results.\n\n\nBy segment\nUnderstand product value by segments\nYou can create custom segments in Baha Ideas that allow you to group similar organizations and gather insights about a particular type of customer. Try Baha Ideas Advanced to view product value delivered by segment.\nStart a free trial\nBy team\nUnderstand product value by teams\nYou can create teams in Baha Develop to match your engineering organization and organize development work. Try Baha Develop to view product value delivered by teams.\nStart a free trial",
+    "headings": [
+      ["H1", "Product value report"],
+      ["H2", "Value by delivery phase"],
+      ["H2", "Value delivered"],
+      ["H2", "By initiative"],
+      ["H4", "No data available"],
+      ["H2", "By release"],
+      ["H4", "No data available"],
+      ["H2", "By segment"],
+      ["H2", "By team"]
+    ],
+    "tables": [],
+    "title": "Product value report",
+    "images": []
+  }
+}

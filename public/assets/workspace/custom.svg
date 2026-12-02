@@ -1,0 +1,28 @@
+<svg width="79" height="75" viewBox="0 0 79 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3540_10418)">
+<mask id="path-1-inside-1_3540_10418" fill="white">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H75C77.2091 0 79 1.79086 79 4V71C79 73.2091 77.2091 75 75 75H4C1.79086 75 0 73.2091 0 71V4Z"/>
+</mask>
+<path d="M0 4C0 1.79086 1.79086 0 4 0H75C77.2091 0 79 1.79086 79 4V71C79 73.2091 77.2091 75 75 75H4C1.79086 75 0 73.2091 0 71V4Z" fill="white"/>
+<rect x="5.25" y="5.23718" width="6" height="2" rx="1" fill="#96C3EE"/>
+<rect x="20.625" y="5.23718" width="6" height="2" rx="1" fill="#96C3EE"/>
+<rect x="35.25" y="5.23718" width="6" height="2" rx="1" fill="#96C3EE"/>
+<rect x="49.5" y="5.23718" width="6" height="2" rx="1" fill="#96C3EE"/>
+<rect x="64.125" y="5.23718" width="6" height="2" rx="1" fill="#96C3EE"/>
+<path d="M30.75 0V75" stroke="#E0EEF9" stroke-width="0.534884" stroke-linecap="square"/>
+<path d="M16.125 0V75" stroke="#E0EEF9" stroke-width="0.534884" stroke-linecap="square"/>
+<path d="M45.375 0V75" stroke="#E0EEF9" stroke-width="0.534884" stroke-linecap="square"/>
+<path d="M60 0V75" stroke="#E0EEF9" stroke-width="0.534884" stroke-linecap="square"/>
+<rect x="33" y="47" width="24" height="4" rx="2" fill="#F7DC52"/>
+<path d="M0 32H39C40.1046 32 41 32.8954 41 34C41 35.1046 40.1046 36 39 36H0V32Z" fill="#FFC655"/>
+<path d="M0 17H19C20.1046 17 21 17.8954 21 19C21 20.1046 20.1046 21 19 21H0V17Z" fill="#F97E6E"/>
+<path d="M49 64C49 62.8954 49.8954 62 51 62H75V66H51C49.8954 66 49 65.1046 49 64Z" fill="#E852D9"/>
+<path d="M0.1875 0H74.8125" stroke="#E0EEF9" stroke-width="0.534884"/>
+</g>
+<path d="M4 0V1H75V0V-1H4V0ZM79 4H78V71H79H80V4H79ZM75 75V74H4V75V76H75V75ZM0 71H1V4H0H-1V71H0ZM4 75V74C2.34314 74 1 72.6569 1 71H0H-1C-1 73.7614 1.23857 76 4 76V75ZM79 71H78C78 72.6569 76.6569 74 75 74V75V76C77.7614 76 80 73.7614 80 71H79ZM75 0V1C76.6569 1 78 2.34315 78 4H79H80C80 1.23858 77.7614 -1 75 -1V0ZM4 0V-1C1.23858 -1 -1 1.23858 -1 4H0H1C1 2.34315 2.34315 1 4 1V0Z" fill="#E1E1E1" mask="url(#path-1-inside-1_3540_10418)"/>
+<defs>
+<clipPath id="clip0_3540_10418">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H75C77.2091 0 79 1.79086 79 4V71C79 73.2091 77.2091 75 75 75H4C1.79086 75 0 73.2091 0 71V4Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

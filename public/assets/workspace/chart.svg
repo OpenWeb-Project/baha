@@ -1,0 +1,28 @@
+<svg width="75" height="75" viewBox="0 0 75 75" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3504_10472)">
+<mask id="path-1-inside-1_3504_10472" fill="white">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H71C73.2091 0 75 1.79086 75 4V71C75 73.2091 73.2091 75 71 75H4C1.79086 75 0 73.2091 0 71V4Z"/>
+</mask>
+<path d="M0 4C0 1.79086 1.79086 0 4 0H71C73.2091 0 75 1.79086 75 4V71C75 73.2091 73.2091 75 71 75H4C1.79086 75 0 73.2091 0 71V4Z" fill="white"/>
+<mask id="mask0_3504_10472" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="75" height="75">
+<rect x="1" y="1" width="73" height="73" rx="3" fill="white" stroke="white" stroke-width="2"/>
+</mask>
+<g mask="url(#mask0_3504_10472)">
+<path d="M0.186279 36.5H75.1863" stroke="#E0EEF9" stroke-width="0.5" stroke-linecap="square" stroke-dasharray="1 1"/>
+<path d="M0.186279 49.5H75.1863" stroke="#E0EEF9" stroke-width="0.5" stroke-linecap="square" stroke-dasharray="1 1"/>
+<path d="M0.186279 62H75.1863" stroke="#E0EEF9" stroke-width="0.5" stroke-linecap="square" stroke-dasharray="1 1"/>
+<path d="M0.186279 24.5H75.1863" stroke="#E0EEF9" stroke-width="0.5" stroke-linecap="square" stroke-dasharray="1 1"/>
+<path d="M0.186279 11.5H75.1863" stroke="#E0EEF9" stroke-width="0.5" stroke-linecap="square" stroke-dasharray="1 1"/>
+<rect x="14.1863" y="16" width="6" height="63" rx="1" fill="#0073CF"/>
+<rect x="29.1863" y="25" width="6" height="54" rx="1" fill="#6887F5"/>
+<path d="M44.1863 39C44.1863 38.4477 44.634 38 45.1863 38H49.1863C49.7386 38 50.1863 38.4477 50.1863 39V78C50.1863 78.5523 49.7386 79 49.1863 79H45.1863C44.634 79 44.1863 78.5523 44.1863 78V39Z" fill="#B27EFA"/>
+<path d="M59.1863 53C59.1863 52.4477 59.634 52 60.1863 52H64.1863C64.7386 52 65.1863 52.4477 65.1863 53V78C65.1863 78.5523 64.7386 79 64.1863 79H60.1863C59.634 79 59.1863 78.5523 59.1863 78V53Z" fill="#24CF87"/>
+</g>
+</g>
+<path d="M4 0V1H71V0V-1H4V0ZM75 4H74V71H75H76V4H75ZM71 75V74H4V75V76H71V75ZM0 71H1V4H0H-1V71H0ZM4 75V74C2.34315 74 1 72.6569 1 71H0H-1C-1 73.7614 1.23858 76 4 76V75ZM75 71H74C74 72.6569 72.6569 74 71 74V75V76C73.7614 76 76 73.7614 76 71H75ZM71 0V1C72.6569 1 74 2.34315 74 4H75H76C76 1.23858 73.7614 -1 71 -1V0ZM4 0V-1C1.23858 -1 -1 1.23858 -1 4H0H1C1 2.34315 2.34315 1 4 1V0Z" fill="#E1E1E1" mask="url(#path-1-inside-1_3504_10472)"/>
+<defs>
+<clipPath id="clip0_3504_10472">
+<path d="M0 4C0 1.79086 1.79086 0 4 0H71C73.2091 0 75 1.79086 75 4V71C75 73.2091 73.2091 75 71 75H4C1.79086 75 0 73.2091 0 71V4Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>
